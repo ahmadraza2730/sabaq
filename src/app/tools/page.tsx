@@ -24,6 +24,12 @@ const I = {
   event: "M4 5h16v15H4zM4 9h16M8 13h3v3H8z",
   mail: "M4 6h16v12H4zM4 7l8 6 8-6",
   apply: "M12 3l9 5-9 5-9-5zM21 8v6",
+  clock: "M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2",
+  cards: "M4 7h12v13H4zM8 4h12v13",
+  flag: "M5 21V4M5 4h12l-2 4 2 4H5",
+  cv: "M6 3h12v18H6zM9 8h6M9 12h6M9 16h4",
+  book: "M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5",
+  star: "M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z",
 };
 
 const GROUPS: { title: string; tools: { href: string; name: string; text: string; icon: string }[] }[] = [
@@ -38,23 +44,31 @@ const GROUPS: { title: string; tools: { href: string; name: string; text: string
   {
     title: "Exams",
     tools: [
+      { href: "/exams", name: "Exam countdown", text: "Datesheet and revision plan", icon: I.clock },
       { href: "/past-papers", name: "Past papers", text: "2,300+ papers by course", icon: I.paper },
       { href: "/mock", name: "Mock exams", text: "Timed papers with answers", icon: I.mock },
+    ],
+  },
+  {
+    title: "Revision",
+    tools: [
+      { href: "/flashcards", name: "Flashcards", text: "Cards and quick quizzes", icon: I.cards },
       { href: "/saved", name: "Saved papers", text: "Read offline", icon: I.saved },
+      { href: "/gpa", name: "GPA calculator", text: "GPA, CGPA, final marks", icon: I.gpa },
     ],
   },
   {
     title: "Coding",
     tools: [
       { href: "/practice", name: "Practice", text: "Sabaq and LeetCode problems", icon: I.code },
-      { href: "/compiler", name: "Compiler", text: "Run C++ and Java", icon: I.terminal },
+      { href: "/contests", name: "Contests", text: "LeetCode, Codeforces, CodeChef", icon: I.flag },
       { href: "/practice/leaderboard", name: "Leaderboard", text: "Most problems solved", icon: I.trophy },
     ],
   },
   {
-    title: "Grades and projects",
+    title: "Career",
     tools: [
-      { href: "/gpa", name: "GPA calculator", text: "GPA, CGPA, final marks", icon: I.gpa },
+      { href: "/cv", name: "CV and internships", text: "Build, get feedback, apply", icon: I.cv },
       { href: "/fyp", name: "FYP corner", text: "Ideas and supervisors", icon: I.fyp },
       { href: "/teams", name: "Team finder", text: "Partners for projects", icon: I.team },
     ],
@@ -62,8 +76,16 @@ const GROUPS: { title: string; tools: { href: string; name: string; text: string
   {
     title: "Campus",
     tools: [
-      { href: "/events", name: "Events", text: "Competitions and internships", icon: I.event },
+      { href: "/events", name: "Events", text: "Competitions and talks", icon: I.event },
+      { href: "/books", name: "Book exchange", text: "Buy, sell, give away", icon: I.book },
       { href: "/faculty", name: "Faculty", text: "Teacher emails", icon: I.mail },
+    ],
+  },
+  {
+    title: "More",
+    tools: [
+      { href: "/fast", name: "FAST at a glance", text: "Campuses, history, big events", icon: I.star },
+      { href: "/compiler", name: "Compiler", text: "Run C++ and Java", icon: I.terminal },
       { href: "/admissions", name: "How to apply", text: "For freshers", icon: I.apply },
     ],
   },

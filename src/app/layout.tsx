@@ -84,9 +84,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
               <p className="mt-3 max-w-xs text-ink-soft">Notes, past papers and tools for FAST-NUCES students.</p>
             </div>
             {[
-              { title: "Study", links: [["/u/fast-nuces", "Courses"], ["/past-papers", "Past papers"], ["/practice", "Practice"], ["/mock", "Mock exams"], ["/assistant", "Assistant"]] },
-              { title: "Tools", links: [["/tasks", "My work"], ["/timetable", "Timetable"], ["/gpa", "GPA calculator"], ["/events", "Events"], ["/tools", "All tools"]] },
-              { title: "Sabaq", links: [["/faculty", "Faculty"], ["/admissions", "How to apply"], ["/upload", "Upload a file"], ["/privacy", "Privacy"], ["/terms", "Terms"]] },
+              { title: "Study", links: [["/u/fast-nuces", "Courses"], ["/past-papers", "Past papers"], ["/practice", "Practice"], ["/mock", "Mock exams"], ["/flashcards", "Flashcards"]] },
+              { title: "Tools", links: [["/tasks", "My work"], ["/exams", "Exam countdown"], ["/timetable", "Timetable"], ["/cv", "CV and internships"], ["/tools", "All tools"]] },
+              { title: "Sabaq", links: [["/fast", "FAST at a glance"], ["/admissions", "How to apply"], ["/upload", "Upload a file"], ["/privacy", "Privacy"], ["/terms", "Terms"]] },
             ].map((col) => (
               <nav key={col.title} aria-label={col.title} className="grid content-start gap-2">
                 <p className="font-semibold">{col.title}</p>

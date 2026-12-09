@@ -1,7 +1,7 @@
 // Sabaq service worker: keeps the pages you have opened and the site's own
 // files available offline. Saved past papers live in their own cache
 // ("sabaq-papers"), filled from the Saved papers page, and are never evicted here.
-const VERSION = "sabaq-v1";
+const VERSION = "sabaq-v2";
 const PAGES = `${VERSION}-pages`;
 const ASSETS = `${VERSION}-assets`;
 const OFFLINE = "/offline";
@@ -69,4 +69,39 @@ self.addEventListener("fetch", (event) => {
         .catch(() => caches.match(request).then((hit) => hit || caches.match(OFFLINE))),
     );
   }
+});
+
+// Morning reminders sent by the server (see /api/cron/reminders).
+self.addEventListener("push", (event) => {
+  let data = {};
+  try {
+    data = event.data ? event.data.json() : {};
+  } catch {
+    data = { body: event.data ? event.data.text() : "" };
+  }
+  event.waitUntil(
+    self.registration.showNotification(data.title || "Sabaq", {
+      body: data.body || "",
+      icon: "/icon-192.png",
+      badge: "/icon-192.png",
+      tag: data.tag || "sabaq",
+      data: { url: data.url || "/" },
+    }),
+  );
+});
+
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  const target = new URL((event.notification.data && event.notification.data.url) || "/", self.location.origin).href;
+  event.waitUntil(
+    self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((windows) => {
+      for (const w of windows) {
+        if (w.url.startsWith(self.location.origin) && "focus" in w) {
+          w.navigate(target);
+          return w.focus();
+        }
+      }
+      return self.clients.openWindow(target);
+    }),
+  );
 });

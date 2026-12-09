@@ -1,3 +1,5 @@
+import { PhoneReminders } from "@/components/PhoneReminders";
+import { VAPID_PUBLIC } from "@/lib/push";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { redirect } from "next/navigation";
@@ -278,6 +280,7 @@ export default async function TasksPage({ searchParams }: PageProps<"/tasks">) {
         </div>
 
         <aside className="grid content-start gap-6">
+          <PhoneReminders publicKey={VAPID_PUBLIC} />
           <section className="sheet sheet-tight p-5">
             <h2 className="font-display text-lg font-bold">Add a reminder</h2>
             <form action={addTask} className="mt-3 grid gap-3">

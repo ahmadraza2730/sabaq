@@ -24,7 +24,9 @@ export const TOOL_GROUPS: { title: string; links: Link_[] }[] = [
     title: "Study",
     links: [
       { href: "/assistant", label: "Study assistant", hint: "Ask about any course" },
+      { href: "/exams", label: "Exam countdown", hint: "Datesheet and revision plan" },
       { href: "/mock", label: "Mock exams", hint: "Timed papers with answers" },
+      { href: "/flashcards", label: "Flashcards", hint: "Cards and quizzes" },
       { href: "/gpa", label: "GPA calculator", hint: "GPA, CGPA, final marks" },
       { href: "/saved", label: "Saved papers", hint: "Read offline" },
     ],
@@ -33,14 +35,18 @@ export const TOOL_GROUPS: { title: string; links: Link_[] }[] = [
     title: "Campus",
     links: [
       { href: "/timetable", label: "Timetable", hint: "Classes and attendance" },
-      { href: "/events", label: "Events", hint: "Competitions and internships" },
+      { href: "/events", label: "Events", hint: "Competitions and talks" },
+      { href: "/books", label: "Book exchange", hint: "Buy, sell, give away" },
       { href: "/faculty", label: "Faculty", hint: "Teacher emails" },
       { href: "/teams", label: "Team finder", hint: "Projects and hackathons" },
+      { href: "/fast", label: "FAST at a glance", hint: "Campuses and history" },
     ],
   },
   {
-    title: "More",
+    title: "Career",
     links: [
+      { href: "/cv", label: "CV and internships", hint: "Build, review, apply" },
+      { href: "/contests", label: "Contests", hint: "LeetCode, Codeforces" },
       { href: "/fyp", label: "FYP corner", hint: "Ideas and supervisors" },
       { href: "/compiler", label: "Compiler", hint: "C++ and Java" },
       { href: "/practice/leaderboard", label: "Leaderboard", hint: "Practice rankings" },

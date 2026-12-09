@@ -168,7 +168,7 @@ export default async function EventsPage({ searchParams }: PageProps<"/events">)
           )}
         </section>
 
-        <aside>
+        <aside id="add" className="scroll-mt-20">
           {error && (
             <p role="alert" className="mb-3 rounded border border-margin bg-sheet p-3 text-sm">
               {error}

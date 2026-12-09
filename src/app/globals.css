@@ -493,3 +493,24 @@ body {
   border-radius: 2px;
   background: linear-gradient(90deg, var(--color-ultra), var(--color-ultra-2));
 }
+
+/* CV builder: print only the CV page. */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
+  body:has(#cv-print) header,
+  body:has(#cv-print) footer,
+  body:has(#cv-print) nav,
+  body:has(#cv-print) .nav-progress {
+    display: none !important;
+  }
+  body:has(#cv-print) {
+    background: #fff !important;
+  }
+  body:has(#cv-print) main {
+    padding: 0 !important;
+    max-width: none !important;
+  }
+}
