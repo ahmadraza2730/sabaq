@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { LeetCodeList } from "@/components/LeetCodeList";
+import { COURSE_SETS } from "@/lib/leetcode";
 import { listProblems, TRACKS, type Track } from "@/lib/practice";
 import { createClient, getSession } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = {
   title: "Coding practice",
-  description: "PF, OOP and DSA practice problems with a built-in C++ and Java compiler, for FAST-NUCES students.",
+  description: "PF, OOP and DSA practice problems with a built-in C++ and Java compiler, plus every LeetCode problem sorted by FAST course.",
 };
 
 const LEVEL_TONE: Record<string, string> = {
@@ -17,7 +19,11 @@ const LEVEL_TONE: Record<string, string> = {
 
 export default async function PracticePage(props: PageProps<"/practice">) {
   const query = await props.searchParams;
-  const pick = typeof query.track === "string" ? query.track.toUpperCase() : "";
+  // One course filter for both lists. Older links used ?track=PF|OOP|DSA.
+  const LEGACY: Record<string, string> = { PF: "pf", OOP: "oop", DSA: "ds" };
+  const rawCourse = typeof query.course === "string" ? query.course : LEGACY[String(query.track ?? "").toUpperCase()] ?? "";
+  const course = rawCourse in COURSE_SETS ? rawCourse : "";
+  const TRACK_FOR: Record<string, Track> = { pf: "PF", oop: "OOP", ds: "DSA" };
   const session = await getSession();
   const problems = listProblems();
 
@@ -53,7 +59,7 @@ export default async function PracticePage(props: PageProps<"/practice">) {
     return d.toLocaleDateString("en-CA", { timeZone: "Asia/Karachi" });
   });
 
-  const tracks = (Object.keys(TRACKS) as Track[]).filter((t) => !pick || t === pick);
+  const tracks = (Object.keys(TRACKS) as Track[]).filter((t) => !course || TRACK_FOR[course] === t);
   const solvedCount = problems.filter((p) => solved.has(p.slug)).length;
 
   return (
@@ -64,19 +70,14 @@ export default async function PracticePage(props: PageProps<"/practice">) {
             Coding practice
           </h1>
           <p className="mt-3 text-lg text-ink-soft">
-            Problems for PF, OOP and DSA in the style of LeetCode. Write C++ or
-            Java in the browser, run it on the sample, then submit against the
-            hidden tests.
+            Sabaq problems you can run right here in C++ or Java, and{" "}
+            <a href="#leetcode" className="ink-link font-semibold text-ink">every LeetCode problem</a>{" "}
+            sorted by FAST course.
           </p>
         </div>
-        <div className="flex flex-wrap gap-2">
-          <Link href="/practice/leetcode" className="btn">
-            All LeetCode problems
-          </Link>
-          <Link href="/compiler" className="btn btn-quiet">
-            Open the compiler
-          </Link>
-        </div>
+        <Link href="/compiler" className="btn btn-quiet">
+          Open the compiler
+        </Link>
       </div>
 
       {session ? (
@@ -113,16 +114,16 @@ export default async function PracticePage(props: PageProps<"/practice">) {
       )}
 
       <nav aria-label="Course" className="mt-6 flex flex-wrap gap-1.5">
-        {["", "PF", "OOP", "DSA"].map((t) => (
+        {[["", "All courses"], ...Object.entries(COURSE_SETS).map(([key, set]) => [key, set.short])].map(([key, label]) => (
           <Link
-            key={t || "all"}
-            href={t ? `/practice?track=${t}` : "/practice"}
-            aria-current={pick === t ? "page" : undefined}
-            className={`rounded border px-3 py-1.5 text-sm font-semibold ${
-              pick === t ? "border-ink bg-ink text-sheet" : "border-rule bg-sheet hover:border-ink"
+            key={key || "all"}
+            href={key ? `/practice?course=${key}` : "/practice"}
+            aria-current={course === key ? "page" : undefined}
+            className={`rounded-lg border px-3 py-1.5 text-sm font-semibold ${
+              course === key ? "border-ink bg-ink text-sheet" : "border-rule bg-sheet hover:border-ink"
             }`}
           >
-            {t || "All"}
+            {label}
           </Link>
         ))}
       </nav>
@@ -169,11 +170,7 @@ export default async function PracticePage(props: PageProps<"/practice">) {
         );
       })}
 
-      <p className="mt-10 max-w-2xl text-sm text-ink-soft">
-        Problems are written for Sabaq and cover the classic interview and exam
-        patterns. Code runs on Compiler Explorer (godbolt.org) with its time and
-        memory limits.
-      </p>
+      <LeetCodeList query={query} course={course} />
     </>
   );
 }

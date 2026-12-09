@@ -43,14 +43,14 @@ export const TOOL_GROUPS: { title: string; links: Link_[] }[] = [
     links: [
       { href: "/fyp", label: "FYP corner", hint: "Ideas and supervisors" },
       { href: "/compiler", label: "Compiler", hint: "C++ and Java" },
-      { href: "/practice/leetcode", label: "LeetCode problems", hint: "All 4,138, by topic" },
+      { href: "/practice/leaderboard", label: "Leaderboard", hint: "Practice rankings" },
       { href: "/admissions", label: "How to apply", hint: "For freshers" },
     ],
   },
 ];
 
 function isActive(path: string, href: string) {
-  if (href === "/practice") return path === "/practice" || (path.startsWith("/practice/") && !path.startsWith("/practice/leetcode"));
+  if (href === "/practice") return path === "/practice" || (path.startsWith("/practice/") && !path.startsWith("/practice/leaderboard"));
   return path === href || path.startsWith(`${href}/`);
 }
 

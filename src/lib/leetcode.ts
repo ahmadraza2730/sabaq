@@ -39,21 +39,21 @@ export function leetCodeUrl(slug: string) {
 }
 
 /** FAST courses mapped to the LeetCode topics that practise them. */
-export const COURSE_SETS: Record<string, { name: string; course: string; topics?: string[]; category?: string }> = {
-  pf: { name: "Programming Fundamentals", course: "CS1002", topics: ["array", "string", "math", "simulation", "matrix"] },
-  oop: { name: "Object Oriented Programming", course: "CS1004", topics: ["design", "iterator"] },
+export const COURSE_SETS: Record<string, { name: string; short: string; course: string; topics?: string[]; category?: string }> = {
+  pf: { name: "Programming Fundamentals", short: "PF", course: "CS1002", topics: ["array", "string", "math", "simulation", "matrix"] },
+  oop: { name: "Object Oriented Programming", short: "OOP", course: "CS1004", topics: ["design", "iterator"] },
   ds: {
-    name: "Data Structures",
+    name: "Data Structures", short: "Data Structures",
     course: "CS2001",
     topics: ["linked-list", "doubly-linked-list", "stack", "queue", "tree", "binary-tree", "binary-search-tree", "hash-table", "heap-priority-queue", "trie"],
   },
   algo: {
-    name: "Design and Analysis of Algorithms",
+    name: "Design and Analysis of Algorithms", short: "Algorithms",
     course: "CS2009",
     topics: ["dynamic-programming", "greedy", "divide-and-conquer", "backtracking", "graph", "shortest-path", "sorting", "binary-search", "minimum-spanning-tree", "topological-sort"],
   },
-  db: { name: "Database Systems", course: "CS2005", category: "Database" },
-  os: { name: "Operating Systems", course: "CS2006", category: "Concurrency" },
+  db: { name: "Database Systems", short: "Databases", course: "CS2005", category: "Database" },
+  os: { name: "Operating Systems", short: "Operating Systems", course: "CS2006", category: "Concurrency" },
 };
 
 /** Topics with their problem counts, most common first. */

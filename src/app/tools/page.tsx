@@ -18,7 +18,6 @@ const I = {
   code: "M8 8l-4 4 4 4M16 8l4 4-4 4",
   terminal: "M4 5h16v14H4zM7 9l3 3-3 3M12 15h5",
   trophy: "M8 21h8M12 17v4M7 4h10v4a5 5 0 0 1-10 0zM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4",
-  list: "M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01",
   gpa: "M5 3h14v18H5zM8 7h8M8 11h2M12 11h2M8 15h2M12 15h2M16 11v4",
   fyp: "M12 3l9 5-9 5-9-5zM7 11v5c3 2 7 2 10 0v-5",
   team: "M9 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 20c0-3 3-5 6-5s6 2 6 5M17 11a3 3 0 1 0 0-6M21 20c0-2-1-4-4-5",
@@ -47,9 +46,9 @@ const GROUPS: { title: string; tools: { href: string; name: string; text: string
   {
     title: "Coding",
     tools: [
-      { href: "/practice", name: "Practice", text: "PF, OOP and DSA problems", icon: I.code },
+      { href: "/practice", name: "Practice", text: "Sabaq and LeetCode problems", icon: I.code },
       { href: "/compiler", name: "Compiler", text: "Run C++ and Java", icon: I.terminal },
-      { href: "/practice/leetcode", name: "LeetCode problems", text: "All 4,138, by course and topic", icon: I.list },
+      { href: "/practice/leaderboard", name: "Leaderboard", text: "Most problems solved", icon: I.trophy },
     ],
   },
   {
