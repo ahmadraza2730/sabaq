@@ -51,7 +51,7 @@ function Field({
   hint?: string;
 }) {
   return (
-    <label className="grid gap-1 text-sm">
+    <label className="grid content-start gap-1 text-sm">
       <span className="font-medium">{label}</span>
       <input
         inputMode="decimal"
@@ -95,7 +95,7 @@ export function MeritCalculator() {
             ))}
           </select>
         </label>
-        <div className="grid grid-cols-2 gap-3">
+        <div className="grid grid-cols-2 items-start gap-3">
           <Field label="Matric (SSC) marks" value={sscO} onChange={setSscO} />
           <Field label="Out of" value={sscT} onChange={setSscT} />
           <Field

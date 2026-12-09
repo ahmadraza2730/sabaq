@@ -140,7 +140,11 @@ export function FacultyDirectory({
           (rank === "all" || p.k === rank) &&
           (!onlyHeads || p.h === 1) &&
           (!onlySupervisors || p.s === 1) &&
-          words.every((w) => `${p.n} ${p.e ?? ""} ${p.r} ${p.d}`.toLowerCase().includes(w)),
+          words.every((w) => {
+            // Match the start of a word, so "hammad" finds Hammad but not every Muhammad.
+            const hay = ` ${p.n} ${p.e ?? ""} ${p.r} ${p.d}`.toLowerCase().replace(/[.@()&,-]/g, " ");
+            return hay.includes(` ${w}`);
+          }),
       )
       .sort(
         (a, b) =>
