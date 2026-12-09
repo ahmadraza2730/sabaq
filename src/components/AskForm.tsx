@@ -90,13 +90,13 @@ export function AskForm({
 
       <div aria-live="polite" className="mt-8 grid gap-6">
         {pending && (
-          <div className="sheet sheet-tight p-5 pl-6" aria-hidden="true">
+          <div className="sheet sheet-tight p-5" aria-hidden="true">
             <div className="h-3 w-2/3 rounded bg-rule motion-safe:animate-pulse" />
             <div className="mt-3 h-3 w-1/2 rounded bg-rule motion-safe:animate-pulse" />
           </div>
         )}
         {history.map((exchange) => (
-          <section key={exchange.id} className="sheet sheet-tight p-5 pl-6">
+          <section key={exchange.id} className="sheet sheet-tight p-5">
             <h2 className="font-semibold">{exchange.question}</h2>
             {exchange.result.ok ? (
               <>

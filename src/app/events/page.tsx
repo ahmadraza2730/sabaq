@@ -33,7 +33,7 @@ function fmt(e: CampusEvent) {
 function EventCard({ e, mine }: { e: CampusEvent; mine: boolean }) {
   const f = fmt(e);
   return (
-    <li className="sheet sheet-tight grid grid-cols-[4rem_1fr] gap-4 p-4 pl-6">
+    <li className="sheet sheet-tight grid grid-cols-[4rem_1fr] gap-4 p-4">
       <div className="grid h-16 place-items-center rounded-lg bg-[linear-gradient(135deg,var(--color-ultra),var(--color-ultra-2))] text-white">
         <span className="text-center leading-tight">
           <span className="block text-xs font-semibold uppercase">{f.month}</span>
@@ -148,7 +148,7 @@ export default async function EventsPage({ searchParams }: PageProps<"/events">)
           <h2 className="mt-12 font-display text-2xl font-bold">Flagship events</h2>
           <ul className="mt-4 grid gap-3 sm:grid-cols-3">
             {FLAGSHIPS.map((f) => (
-              <li key={f.name} className="lift sheet sheet-tight p-4 pl-6">
+              <li key={f.name} className="lift sheet sheet-tight p-4">
                 <p className="font-display text-xl font-extrabold ink-gradient">{f.name}</p>
                 <p className="text-xs font-semibold text-ink-soft">FAST {f.campus}</p>
                 <p className="mt-2 text-sm text-ink-soft">{f.text}</p>
@@ -180,7 +180,7 @@ export default async function EventsPage({ searchParams }: PageProps<"/events">)
             </p>
           )}
           {session ? (
-            <form action={submitEvent} className="sheet sheet-tight grid gap-3 p-5 pl-7 text-sm lg:sticky lg:top-20">
+            <form action={submitEvent} className="sheet sheet-tight grid gap-3 p-5 text-sm lg:sticky lg:top-20">
               <h2 className="font-display text-lg font-bold">Add an event</h2>
               <label className="grid gap-1">
                 <span className="font-medium">Title</span>
@@ -234,7 +234,7 @@ export default async function EventsPage({ searchParams }: PageProps<"/events">)
               <button className="btn">Submit event</button>
             </form>
           ) : (
-            <div className="sheet sheet-tight p-5 pl-7 text-sm">
+            <div className="sheet sheet-tight p-5 text-sm">
               <p className="font-semibold">Running an event?</p>
               <p className="mt-1 text-ink-soft">Sign in to add it to the calendar.</p>
               <Link href="/login?next=/events" className="btn mt-3">

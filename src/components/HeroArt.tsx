@@ -23,7 +23,7 @@ export function HeroArt() {
         {Array.from({ length: 9 }, (_, i) => (
           <line key={i} x1="18" x2="402" y1={52 + i * 30} y2={52 + i * 30} className="stroke-rule" strokeWidth="1" />
         ))}
-        <line x1="70" x2="70" y1="14" y2="314" className="stroke-margin" strokeWidth="2" />
+        <line x1="70" x2="70" y1="14" y2="314" className="stroke-rule" strokeWidth="1.5" />
       </g>
       <rect x="18" y="14" width="384" height="300" rx="6" fill="none" className="stroke-rule" strokeWidth="1.5" />
 

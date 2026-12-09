@@ -184,7 +184,7 @@ export default function AdmissionsPage() {
             </a>
           </div>
         </div>
-        <aside className="sheet sheet-tight p-5 pl-7">
+        <aside className="sheet sheet-tight p-5">
           <h2 className="font-display text-lg font-bold">When to apply</h2>
           <p className="mt-1 text-sm text-ink-soft">
             Fall 2027 dates are not out yet. Last year&apos;s dates:
@@ -216,8 +216,8 @@ export default function AdmissionsPage() {
         <h2 className="font-display text-3xl font-bold">From form to first class</h2>
         <Reveal as="ol" className="mt-6 grid gap-3">
           {STEPS.map((s, i) => (
-            <li key={s.title} className="sheet sheet-tight grid gap-1 p-4 pl-7 sm:grid-cols-[3rem_1fr] sm:gap-4">
-              <span className="font-display text-3xl font-extrabold text-margin tabular-nums">{i + 1}</span>
+            <li key={s.title} className="sheet sheet-tight grid gap-1 p-4 sm:grid-cols-[3rem_1fr] sm:gap-4">
+              <span className="font-display text-3xl font-extrabold ink-gradient tabular-nums">{i + 1}</span>
               <span>
                 <span className="block font-display text-lg font-bold">{s.title}</span>
                 <span className="mt-1 block text-ink-soft">{s.text}</span>
@@ -234,7 +234,7 @@ export default function AdmissionsPage() {
         </p>
         <div className="mt-6 grid gap-3 lg:grid-cols-3">
           {ELIGIBILITY.map((e) => (
-            <article key={e.family} className="sheet sheet-tight flex flex-col p-5 pl-7">
+            <article key={e.family} className="sheet sheet-tight flex flex-col p-5">
               <h3 className="font-display text-xl font-bold">{e.family}</h3>
               <p className="text-sm text-ink-soft">{e.programs}</p>
               <dl className="mt-4 grid gap-2 text-sm">
@@ -375,7 +375,7 @@ export default function AdmissionsPage() {
           Fees for 2026-27. FAST charges by credit hour, so each semester&apos;s fee depends on how many you take.
         </p>
         <div className="mt-6 grid gap-6 lg:grid-cols-2">
-          <dl className="sheet sheet-tight grid gap-3 p-5 pl-7 text-sm">
+          <dl className="sheet sheet-tight grid gap-3 p-5 text-sm">
             {[
               ["Application fee", "Rs 3,000, non-refundable"],
               ["Tuition", "Rs 12,000 per credit hour"],
@@ -389,7 +389,7 @@ export default function AdmissionsPage() {
               </div>
             ))}
           </dl>
-          <div className="sheet sheet-tight p-5 pl-7 text-sm">
+          <div className="sheet sheet-tight p-5 text-sm">
             <h3 className="font-display text-lg font-bold">Worked example</h3>
             <p className="mt-1 text-ink-soft">FAST&apos;s own example of a 15 credit hour semester:</p>
             <dl className="mt-3 grid gap-1.5 tabular-nums">
@@ -417,7 +417,7 @@ export default function AdmissionsPage() {
         <h2 className="font-display text-3xl font-bold">Help paying for it</h2>
         <ul className="mt-6 grid gap-3 sm:grid-cols-2">
           {SCHOLARSHIPS.map(([title, text]) => (
-            <li key={title} className="lift sheet sheet-tight p-4 pl-6">
+            <li key={title} className="lift sheet sheet-tight p-4">
               <span className="block font-display font-bold">{title}</span>
               <span className="mt-1 block text-sm text-ink-soft">{text}</span>
             </li>
@@ -458,7 +458,7 @@ export default function AdmissionsPage() {
             ))}
           </ul>
         </div>
-        <div className="sheet sheet-tight flex flex-col justify-center p-5 pl-7">
+        <div className="sheet sheet-tight flex flex-col justify-center p-5">
           <p className="font-display text-xl font-bold">Ready to apply?</p>
           <p className="mt-1 text-sm text-ink-soft">Rules can change each year, so check nu.edu.pk before you pay.</p>
           <a href="https://admissions.nu.edu.pk" target="_blank" rel="noopener noreferrer" className="btn mt-4 self-start">

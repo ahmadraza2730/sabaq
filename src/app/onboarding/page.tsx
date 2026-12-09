@@ -33,7 +33,7 @@ export default async function OnboardingPage({
 
       <ErrorNote message={one(query.error)} />
 
-      <form action={saveFastProfile} className="sheet sheet-tight mt-6 grid gap-5 p-6 pl-7">
+      <form action={saveFastProfile} className="sheet sheet-tight mt-6 grid gap-5 p-6">
         <input type="hidden" name="next" value={next} />
         <label className="grid gap-1 text-sm font-medium">
           Full name

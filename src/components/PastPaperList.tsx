@@ -75,7 +75,7 @@ export function PastPaperList({ papers, showFolder = false }: { papers: PastPape
   return (
     <div className="grid gap-6">
       {showFilters && (
-        <div className="sheet sheet-tight grid gap-3 p-4 pl-6 text-sm">
+        <div className="sheet sheet-tight grid gap-3 p-4 text-sm">
           <div className="flex flex-wrap items-center gap-1.5">
             <span className="mr-1 w-16 text-ink-soft">Exam</span>
             <Chip on={kind === "all"} onClick={() => setKind("all")}>All</Chip>

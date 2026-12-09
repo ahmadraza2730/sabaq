@@ -79,7 +79,7 @@ export default async function CourseTipsPage({ params, searchParams }: Props) {
     <div className="grid gap-8 lg:grid-cols-[1.4fr_1fr]">
       <div>
         {approved.length > 0 ? (
-          <div className="sheet sheet-tight mb-6 flex flex-wrap items-center gap-x-8 gap-y-3 p-4 pl-6">
+          <div className="sheet sheet-tight mb-6 flex flex-wrap items-center gap-x-8 gap-y-3 p-4">
             <p>
               <span className="stat-number ink-gradient text-3xl">{approved.length}</span>
               <span className="ml-2 text-sm text-ink-soft">{approved.length === 1 ? "tip" : "tips"} from seniors</span>
@@ -90,7 +90,7 @@ export default async function CourseTipsPage({ params, searchParams }: Props) {
             </div>
           </div>
         ) : (
-          <div className="sheet sheet-tight mb-6 p-5 pl-7">
+          <div className="sheet sheet-tight mb-6 p-5">
             <p className="font-semibold">No tips for {course.code} yet</p>
             <p className="mt-1 text-sm text-ink-soft">
               Took this course already? A few lines on what to focus on can save the next batch a lot of stress.
@@ -112,7 +112,7 @@ export default async function CourseTipsPage({ params, searchParams }: Props) {
 
         <ul className="grid gap-3">
           {approved.map((t) => (
-            <li key={t.id} className="sheet sheet-tight p-4 pl-6">
+            <li key={t.id} className="sheet sheet-tight p-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="flex flex-wrap gap-1.5 text-[11px] font-semibold">
                   <span className="rounded border border-rule px-1.5 py-0.5 text-ink-soft">Workload: {LEVELS[t.workload]}</span>
@@ -144,7 +144,7 @@ export default async function CourseTipsPage({ params, searchParams }: Props) {
           </p>
         )}
         {session ? (
-          <form action={addCourseTip.bind(null, course.id, path)} className="sheet sheet-tight grid gap-3 p-5 pl-7 text-sm">
+          <form action={addCourseTip.bind(null, course.id, path)} className="sheet sheet-tight grid gap-3 p-5 text-sm">
             <h2 className="font-display text-lg font-bold">Share a tip</h2>
             <div className="grid grid-cols-2 gap-3">
               <label className="grid gap-1">
@@ -191,7 +191,7 @@ export default async function CourseTipsPage({ params, searchParams }: Props) {
             <button className="btn">Submit tip</button>
           </form>
         ) : (
-          <div className="sheet sheet-tight p-5 pl-7 text-sm">
+          <div className="sheet sheet-tight p-5 text-sm">
             <p className="font-semibold">Took {course.code}?</p>
             <p className="mt-1 text-ink-soft">Sign in to leave a tip for the next batch.</p>
             <Link href={`/login?next=${encodeURIComponent(path)}`} className="btn mt-3">

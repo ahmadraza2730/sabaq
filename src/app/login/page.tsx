@@ -59,7 +59,7 @@ export default async function LoginPage({ searchParams }: PageProps<"/login">) {
         </Reveal>
 
         <Reveal className="mx-auto w-full max-w-md">
-          <div className="sheet sheet-tight p-6 pl-8 shadow-[0_18px_50px_-20px_color-mix(in_srgb,var(--color-ink)_35%,transparent)] sm:p-8 sm:pl-10">
+          <div className="sheet sheet-tight p-6 shadow-[0_18px_50px_-20px_color-mix(in_srgb,var(--color-ink)_35%,transparent)] sm:p-8">
             <h1 className="font-display text-3xl font-extrabold tracking-tight">
               <Scramble text={mode === "signup" ? "Create your account" : "Welcome back"} delay={150} />
             </h1>

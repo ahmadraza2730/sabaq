@@ -47,7 +47,7 @@ export default async function AssistantPage({ searchParams }: PageProps<"/assist
           The study assistant is not switched on yet.
         </p>
       ) : !session ? (
-        <div className="sheet sheet-tight mt-8 p-6 pl-7">
+        <div className="sheet sheet-tight mt-8 p-6">
           <p className="font-semibold">Sign in to ask questions</p>
           <p className="mt-1 text-sm text-ink-soft">
             Accounts keep the assistant free for everyone by limiting daily use.

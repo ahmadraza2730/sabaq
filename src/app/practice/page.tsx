@@ -76,11 +76,11 @@ export default async function PracticePage(props: PageProps<"/practice">) {
 
       {session ? (
         <div className="mt-6 grid gap-3 sm:grid-cols-[auto_auto_1fr] sm:items-center">
-          <div className="sheet sheet-tight p-4 pl-6">
+          <div className="sheet sheet-tight p-4">
             <span className="stat-number ink-gradient text-4xl tabular-nums">{streak}</span>
             <span className="ml-2 text-sm text-ink-soft">day streak {streak > 0 ? "🔥" : ""}</span>
           </div>
-          <div className="sheet sheet-tight p-4 pl-6">
+          <div className="sheet sheet-tight p-4">
             <span className="stat-number ink-gradient text-4xl tabular-nums">{solvedCount}</span>
             <span className="ml-2 text-sm text-ink-soft">of {problems.length} solved</span>
           </div>

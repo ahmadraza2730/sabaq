@@ -45,7 +45,7 @@ function Num({ value, onChange, label, className = "" }: { value: string | numbe
 
 function Panel({ title, children, note }: { title: string; children: React.ReactNode; note?: string }) {
   return (
-    <section className="sheet sheet-tight p-5 pl-7">
+    <section className="sheet sheet-tight p-5">
       <h2 className="font-display text-xl font-bold">{title}</h2>
       {note && <p className="mt-1 text-sm text-ink-soft">{note}</p>}
       <div className="mt-4">{children}</div>

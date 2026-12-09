@@ -63,7 +63,7 @@ export function MockExam({ courses, signedIn, initialSlug }: { courses: Course[]
 
   return (
     <div className="grid gap-6">
-      <div className="sheet sheet-tight grid gap-3 p-5 pl-7 sm:grid-cols-[1fr_12rem_auto] sm:items-end">
+      <div className="sheet sheet-tight grid gap-3 p-5 sm:grid-cols-[1fr_12rem_auto] sm:items-end">
         <label className="grid gap-1 text-sm">
           <span className="font-medium">Course</span>
           <select value={slug} onChange={(e) => setSlug(e.target.value)} className="field py-2">
@@ -101,11 +101,11 @@ export function MockExam({ courses, signedIn, initialSlug }: { courses: Course[]
         </p>
       )}
 
-      {loading && <div className="sheet sheet-tight p-6 pl-8 text-ink-soft">Writing your paper…</div>}
+      {loading && <div className="sheet sheet-tight p-6 text-ink-soft">Writing your paper…</div>}
 
       {paper && (
-        <article className="sheet p-6 pl-8 sm:pl-32">
-          <div className="sticky top-14 z-10 -mx-6 -mt-6 mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-rule bg-sheet/95 px-6 py-3 backdrop-blur sm:-ml-32 sm:pl-32">
+        <article className="sheet p-6">
+          <div className="sticky top-14 z-10 -mx-6 -mt-6 mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-rule bg-sheet/95 px-6 py-3 backdrop-blur">
             <span className={`stat-number text-3xl tabular-nums ${left < 300 && running ? "text-margin" : ""}`}>{clock(left)}</span>
             <span className="flex flex-wrap gap-2">
               {!running && left > 0 && (

@@ -38,7 +38,7 @@ export default async function GpaPage() {
 
       <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_16rem] lg:items-start">
         <GpaTools starter={starter} />
-        <aside className="sheet sheet-tight p-4 pl-6 text-sm lg:sticky lg:top-20">
+        <aside className="sheet sheet-tight p-4 text-sm lg:sticky lg:top-20">
           <h2 className="font-display text-lg font-bold">FAST grade points</h2>
           <table className="mt-2 w-full tabular-nums">
             <tbody>

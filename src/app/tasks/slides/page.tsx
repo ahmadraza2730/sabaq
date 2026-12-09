@@ -50,7 +50,7 @@ export default async function SlidesPage({ searchParams }: PageProps<"/tasks/sli
       <WorkTabs active="slides" />
 
       {!connection ? (
-        <div className="sheet sheet-tight mt-8 max-w-xl p-6 pl-7">
+        <div className="sheet sheet-tight mt-8 max-w-xl p-6">
           <p className="font-semibold">Connect Google Classroom first</p>
           <p className="mt-1 text-sm text-ink-soft">
             Sabaq reads the files your teachers attach to materials, announcements
@@ -61,7 +61,7 @@ export default async function SlidesPage({ searchParams }: PageProps<"/tasks/sli
           </a>
         </div>
       ) : connection.scopes !== "files" ? (
-        <div className="sheet sheet-tight mt-8 max-w-xl p-6 pl-7">
+        <div className="sheet sheet-tight mt-8 max-w-xl p-6">
           <p className="font-semibold">Allow Sabaq to read Classroom files</p>
           <p className="mt-1 text-sm text-ink-soft">
             You connected before slides were added. Connect again and allow the

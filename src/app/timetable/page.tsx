@@ -96,7 +96,7 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
 
       {entries.length > 0 && (
         <section className="mt-8 grid gap-4 lg:grid-cols-[1.3fr_1fr]">
-          <div className="sheet sheet-tight p-5 pl-7">
+          <div className="sheet sheet-tight p-5">
             <h2 className="font-display text-xl font-bold">Today, {DAYS[today.day - 1]}</h2>
             {todays.length === 0 ? (
               <p className="mt-2 text-ink-soft">No classes today.</p>
@@ -138,7 +138,7 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
             )}
           </div>
           {next && (
-            <div className="sheet sheet-tight flex flex-col justify-center p-5 pl-7">
+            <div className="sheet sheet-tight flex flex-col justify-center p-5">
               <p className="text-sm text-ink-soft">Next class</p>
               <p className="mt-1 font-display text-2xl font-bold">{next.course_label}</p>
               <p className="text-ink-soft">
@@ -159,7 +159,7 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
               const tone = s.left < 0 ? "text-margin" : s.left <= 1 ? "text-ultra-2" : "text-ok";
               const pct = s.total ? Math.min(100, (s.absent / s.allowed) * 100) : 0;
               return (
-                <li key={s.key} className="sheet sheet-tight p-4 pl-6">
+                <li key={s.key} className="sheet sheet-tight p-4">
                   <p className="font-semibold">
                     {s.label}
                     {s.kind === "lab" && <span className="ml-1 text-xs text-ink-soft">Lab</span>}
@@ -204,7 +204,7 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
       </section>
 
       <section className="mt-10 grid gap-6 lg:grid-cols-2">
-        <form action={addTimetableEntry} className="sheet sheet-tight grid gap-3 p-5 pl-7 text-sm">
+        <form action={addTimetableEntry} className="sheet sheet-tight grid gap-3 p-5 text-sm">
           <h2 className="font-display text-xl font-bold">Add a class</h2>
           <label className="grid gap-1">
             <span className="font-medium">Course</span>
@@ -250,7 +250,7 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
         </form>
 
         {entries.length > 0 && (
-          <form action={markAttendanceForm} className="sheet sheet-tight grid content-start gap-3 p-5 pl-7 text-sm">
+          <form action={markAttendanceForm} className="sheet sheet-tight grid content-start gap-3 p-5 text-sm">
             <h2 className="font-display text-xl font-bold">Mark an earlier class</h2>
             <label className="grid gap-1">
               <span className="font-medium">Class</span>

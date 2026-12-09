@@ -47,7 +47,7 @@ export default async function FacultyPage({ searchParams }: PageProps<"/faculty"
           [withEmail.toLocaleString("en-US"), "with an official email"],
           [String(supervisors), "PhD supervisors"],
         ].map(([value, label]) => (
-          <li key={label} className="spot sheet sheet-tight relative p-4 pl-6">
+          <li key={label} className="spot sheet sheet-tight relative p-4">
             <span className="stat-number ink-gradient block text-3xl sm:text-4xl">{value}</span>
             <span className="mt-1 block text-sm text-ink-soft">{label}</span>
           </li>

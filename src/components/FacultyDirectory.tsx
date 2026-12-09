@@ -50,7 +50,7 @@ function CopyButton({ text }: { text: string }) {
 
 function Card({ p, campus }: { p: FacultyMember; campus: CampusInfo }) {
   return (
-    <li className="lift sheet sheet-tight relative flex flex-col p-4 pl-6">
+    <li className="lift sheet sheet-tight relative flex flex-col p-4">
       <div className="flex items-start gap-3">
         <span
           aria-hidden="true"
@@ -163,7 +163,7 @@ export function FacultyDirectory({
 
   return (
     <div>
-      <div className="sheet sheet-tight grid gap-3 p-4 pl-6 text-sm">
+      <div className="sheet sheet-tight grid gap-3 p-4 text-sm">
         <label htmlFor="fq" className="sr-only">Search faculty</label>
         <input
           id="fq"

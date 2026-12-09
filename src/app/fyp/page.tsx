@@ -87,8 +87,8 @@ export default async function FypPage({ searchParams }: PageProps<"/fyp">) {
           ["Semester 8: FYP-II", "Build the full system, test it, write the report and prepare the final demo."],
           ["After", "Show it at SOFTEC, NaSCon or PROCOM, and put it on your CV and GitHub."],
         ].map(([title, text], i) => (
-          <div key={title} className="sheet sheet-tight p-4 pl-6">
-            <span className="font-display text-2xl font-extrabold text-margin">{i + 1}</span>
+          <div key={title} className="sheet sheet-tight p-4">
+            <span className="font-display text-2xl font-extrabold ink-gradient">{i + 1}</span>
             <p className="mt-1 font-semibold">{title}</p>
             <p className="mt-1 text-sm text-ink-soft">{text}</p>
           </div>
@@ -119,7 +119,7 @@ export default async function FypPage({ searchParams }: PageProps<"/fyp">) {
         </nav>
         <ul className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {ideas.map((idea) => (
-            <li key={idea.title} className="lift sheet sheet-tight relative flex flex-col p-4 pl-6">
+            <li key={idea.title} className="lift sheet sheet-tight relative flex flex-col p-4">
               <span className="text-xs font-bold text-margin">{idea.area}</span>
               <span className="mt-1 font-display text-lg font-bold leading-snug">{idea.title}</span>
               <span className="mt-1 text-sm text-ink-soft">{idea.text}</span>
@@ -130,7 +130,7 @@ export default async function FypPage({ searchParams }: PageProps<"/fyp">) {
       </section>
 
       <section className="mt-14 grid gap-6 lg:grid-cols-[1fr_1.6fr]">
-        <div className="sheet sheet-tight p-5 pl-7">
+        <div className="sheet sheet-tight p-5">
           <h2 className="font-display text-xl font-bold">What a strong proposal has</h2>
           <ol className="mt-3 grid list-decimal gap-2 pl-5 text-sm text-ink-soft">
             {PROPOSAL.map((p) => (

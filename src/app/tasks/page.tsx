@@ -278,7 +278,7 @@ export default async function TasksPage({ searchParams }: PageProps<"/tasks">) {
         </div>
 
         <aside className="grid content-start gap-6">
-          <section className="sheet sheet-tight p-5 pl-6">
+          <section className="sheet sheet-tight p-5">
             <h2 className="font-display text-lg font-bold">Add a reminder</h2>
             <form action={addTask} className="mt-3 grid gap-3">
               <label className="grid gap-1 text-sm font-medium">
@@ -333,7 +333,7 @@ export default async function TasksPage({ searchParams }: PageProps<"/tasks">) {
             </form>
           </section>
 
-          <section className="sheet sheet-tight p-5 pl-6">
+          <section className="sheet sheet-tight p-5">
             <h2 className="font-display text-lg font-bold">Google Classroom and Calendar</h2>
             {!classroomReady ? (
               <p className="mt-2 text-sm text-ink-soft">

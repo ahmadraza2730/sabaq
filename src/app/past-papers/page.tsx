@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 function CourseCard({ c }: { c: PaperCourse }) {
   return (
-    <li className="lift sheet sheet-tight relative flex flex-col p-4 pl-6">
+    <li className="lift sheet sheet-tight relative flex flex-col p-4">
       <Link href={`/past-papers/${c.slug}`} className="font-display text-base font-bold leading-snug after:absolute after:inset-0 after:content-['']">
         {c.name}
       </Link>
@@ -73,7 +73,7 @@ export default async function PastPapersPage({ searchParams }: PageProps<"/past-
           [solved.toLocaleString("en-US"), "with solutions"],
           [String(courses.length), "courses"],
         ].map(([value, label]) => (
-          <li key={label} className="spot sheet sheet-tight relative p-4 pl-6">
+          <li key={label} className="spot sheet sheet-tight relative p-4">
             <span className="stat-number ink-gradient block text-3xl sm:text-4xl">{value}</span>
             <span className="mt-1 block text-sm text-ink-soft">{label}</span>
           </li>

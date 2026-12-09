@@ -189,8 +189,8 @@ export default async function Home({ searchParams }: PageProps<"/">) {
 
       <Reveal as="ol" className="grid gap-3 pb-14 sm:grid-cols-3">
         {STEPS.map((step, i) => (
-          <li key={step.title} className="lift sheet sheet-tight p-5 pl-7">
-            <span className="font-display text-3xl font-extrabold text-margin">{i + 1}</span>
+          <li key={step.title} className="lift sheet sheet-tight p-5">
+            <span className="font-display text-3xl font-extrabold ink-gradient">{i + 1}</span>
             <span className="mt-1 block font-semibold">{step.title}</span>
             <span className="mt-1 block text-sm text-ink-soft">{step.text}</span>
           </li>
@@ -244,7 +244,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
 
       <Reveal as="ul" className="mb-16 grid grid-cols-2 gap-3 lg:grid-cols-4">
         {stats.map((s) => (
-          <li key={s.label} className="spot sheet sheet-tight relative p-5 pl-7">
+          <li key={s.label} className="spot sheet sheet-tight relative p-5">
             <span className="stat-number ink-gradient block text-4xl sm:text-5xl">
               <CountUp value={s.value} suffix={s.suffix} />
             </span>
@@ -261,7 +261,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
           {TOOLS.map((tool, i) => (
             <li
               key={tool.label}
-              className={`lift sheet sheet-tight relative p-5 pl-7 hover:border-ink ${
+              className={`lift sheet sheet-tight relative p-5 hover:border-ink ${
                 i === 0 || i === 3 ? "lg:col-span-2" : ""
               } ${i === 0 || i === 3 ? "lg:p-7 lg:pl-9" : ""}`}
             >

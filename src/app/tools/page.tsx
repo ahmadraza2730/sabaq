@@ -87,7 +87,7 @@ export default function ToolsPage() {
           <h2 className="mb-4 font-display text-2xl font-bold">{g.title}</h2>
           <Reveal as="ul" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {g.tools.map((t) => (
-              <li key={t.href} className="lift sheet sheet-tight relative flex items-center gap-4 p-4 pl-6">
+              <li key={t.href} className="lift sheet sheet-tight relative flex items-center gap-4 p-4">
                 <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-[linear-gradient(135deg,var(--color-ultra),var(--color-ultra-2))] text-white">
                   <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
                     <path d={t.icon} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />

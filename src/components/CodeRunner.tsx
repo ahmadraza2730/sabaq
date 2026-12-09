@@ -221,7 +221,7 @@ export function CodeRunner({
 
       <div aria-live="polite">
         {result && (
-          <section className="sheet sheet-tight p-4 pl-6 text-sm">
+          <section className="sheet sheet-tight p-4 text-sm">
             {result.error ? (
               <p className="font-semibold text-margin">{result.error}</p>
             ) : (

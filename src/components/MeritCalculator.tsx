@@ -83,7 +83,7 @@ export function MeritCalculator() {
   const hsscShort = hssc !== null && hssc < f.minHssc;
 
   return (
-    <div className="sheet sheet-tight grid gap-5 p-5 pl-7 lg:grid-cols-[1.4fr_1fr]">
+    <div className="sheet sheet-tight grid gap-5 p-5 lg:grid-cols-[1.4fr_1fr]">
       <div className="grid gap-4">
         <label className="grid gap-1 text-sm">
           <span className="font-medium">Program you are applying to</span>

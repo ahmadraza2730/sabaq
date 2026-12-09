@@ -130,7 +130,7 @@ export function SavedPapersList() {
   if (!supported()) return <p className="text-ink-soft">This browser cannot save papers for offline use.</p>;
   if (list.length === 0) {
     return (
-      <div className="sheet sheet-tight p-5 pl-7">
+      <div className="sheet sheet-tight p-5">
         <p className="font-semibold">Nothing saved yet</p>
         <p className="mt-1 text-sm text-ink-soft">
           Open any course&apos;s past papers and tap <span className="font-semibold">Save offline</span>. They will be here
