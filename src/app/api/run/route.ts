@@ -43,6 +43,7 @@ export async function POST(request: NextRequest) {
     .from("code_runs")
     .select("id", { count: "exact", head: true })
     .eq("user_id", session.userId)
+    .eq("kind", "run")
     .gte("created_at", since);
   if ((count ?? 0) >= RUNS_PER_HOUR) {
     return fail(`You have run code ${RUNS_PER_HOUR} times in the last hour. Take a short break and try again.`, 429);

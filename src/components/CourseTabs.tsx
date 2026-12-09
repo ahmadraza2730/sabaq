@@ -13,6 +13,11 @@ export function CourseTabs({ base }: { base: string }) {
       active: pathname.startsWith(`${base}/discuss`),
     },
     {
+      href: `${base}/tips`,
+      label: "Senior tips",
+      active: pathname.startsWith(`${base}/tips`),
+    },
+    {
       href: `${base}/slides`,
       label: "My slides",
       active: pathname.startsWith(`${base}/slides`),

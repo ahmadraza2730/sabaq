@@ -22,11 +22,36 @@ export default async function PracticePage(props: PageProps<"/practice">) {
   const problems = listProblems();
 
   let solved = new Set<string>();
+  let streak = 0;
+  let activeDays = new Set<string>();
   if (session) {
     const supabase = await createClient();
-    const { data } = await supabase.from("practice_solved").select("problem_slug");
+    const since = new Date(Date.now() - 120 * 24 * 3_600_000).toISOString();
+    const [{ data }, { data: runs }] = await Promise.all([
+      supabase.from("practice_solved").select("problem_slug"),
+      supabase
+        .from("code_runs")
+        .select("created_at")
+        .eq("user_id", session.userId)
+        .eq("kind", "run")
+        .gte("created_at", since)
+        .limit(5000),
+    ]);
     solved = new Set((data ?? []).map((r) => r.problem_slug as string));
+    const day = (d: Date) => d.toLocaleDateString("en-CA", { timeZone: "Asia/Karachi" });
+    activeDays = new Set((runs ?? []).map((r) => day(new Date(r.created_at as string))));
+    // Count back from today (or yesterday, if today has no practice yet).
+    const cursor = new Date();
+    if (!activeDays.has(day(cursor))) cursor.setDate(cursor.getDate() - 1);
+    while (activeDays.has(day(cursor))) {
+      streak++;
+      cursor.setDate(cursor.getDate() - 1);
+    }
   }
+  const last28 = Array.from({ length: 28 }, (_, i) => {
+    const d = new Date(Date.now() - (27 - i) * 24 * 3_600_000);
+    return d.toLocaleDateString("en-CA", { timeZone: "Asia/Karachi" });
+  });
 
   const tracks = (Object.keys(TRACKS) as Track[]).filter((t) => !pick || t === pick);
   const solvedCount = problems.filter((p) => solved.has(p.slug)).length;
@@ -49,12 +74,36 @@ export default async function PracticePage(props: PageProps<"/practice">) {
         </Link>
       </div>
 
-      {session && (
+      {session ? (
+        <div className="mt-6 grid gap-3 sm:grid-cols-[auto_auto_1fr] sm:items-center">
+          <div className="sheet sheet-tight p-4 pl-6">
+            <span className="stat-number ink-gradient text-4xl tabular-nums">{streak}</span>
+            <span className="ml-2 text-sm text-ink-soft">day streak {streak > 0 ? "🔥" : ""}</span>
+          </div>
+          <div className="sheet sheet-tight p-4 pl-6">
+            <span className="stat-number ink-gradient text-4xl tabular-nums">{solvedCount}</span>
+            <span className="ml-2 text-sm text-ink-soft">of {problems.length} solved</span>
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div aria-label="Practice in the last 4 weeks" className="grid grid-flow-col grid-rows-4 gap-1">
+              {last28.map((d) => (
+                <span
+                  key={d}
+                  title={d}
+                  className={`size-3 rounded-sm ${activeDays.has(d) ? "bg-[linear-gradient(135deg,var(--color-ultra),var(--color-ultra-2))]" : "bg-rule"}`}
+                />
+              ))}
+            </div>
+            <Link href="/practice/leaderboard" className="btn btn-quiet h-9 px-3 py-0 text-sm">
+              Leaderboard
+            </Link>
+          </div>
+        </div>
+      ) : (
         <p className="mt-5 text-sm">
-          <span className="font-semibold tabular-nums">
-            {solvedCount} of {problems.length}
-          </span>{" "}
-          solved
+          <Link href="/login?next=/practice" className="ink-link font-semibold">Sign in</Link> to save your solutions,
+          keep a daily streak and join the{" "}
+          <Link href="/practice/leaderboard" className="ink-link font-semibold">leaderboard</Link>.
         </p>
       )}
 

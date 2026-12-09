@@ -13,6 +13,8 @@ import "./globals.css";
 import { CommandPalette, SearchButton } from "@/components/CommandPalette";
 import { BottomNav, NavProgress, Spotlight } from "@/components/Effects";
 import { SiteBackdrop } from "@/components/SiteBackdrop";
+import { NotificationBell } from "@/components/NotificationBell";
+import { RegisterServiceWorker } from "@/components/OfflinePapers";
 
 export const metadata: Metadata = {
   title: {
@@ -21,6 +23,8 @@ export const metadata: Metadata = {
   },
   description:
     "Notes, past papers, a study assistant, assignment reminders with Google Classroom sync, and a team finder for FAST-NUCES BS CS, SE, AI, DS and Cyber Security students.",
+  appleWebApp: { capable: true, title: "Sabaq", statusBarStyle: "black-translucent" },
+  icons: { apple: "/apple-touch-icon.png" },
 };
 
 export const viewport: Viewport = {
@@ -49,6 +53,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       href: "/tasks",
       label: dueSoon > 0 ? `My work (${dueSoon} due)` : "My work",
     },
+    { href: "/tools", label: "Tools" },
     { href: "/faculty", label: "Faculty" },
     { href: "/admissions", label: "Apply" },
   ];
@@ -69,6 +74,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <NavProgress />
         <Spotlight />
         <CommandPalette />
+        <RegisterServiceWorker />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:rounded focus:bg-sheet focus:px-3 focus:py-2"
@@ -113,6 +119,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
                 )}
               </nav>
               <SearchButton />
+              {session && <NotificationBell />}
               <ThemeToggle />
               <Link href="/upload" className="btn h-9 px-3 py-0 text-sm">
                 Upload
@@ -158,6 +165,9 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
               </Link>
               <Link href="/teams" className="text-ink-soft hover:text-ink hover:underline">
                 Team finder
+              </Link>
+              <Link href="/tools" className="text-ink-soft hover:text-ink hover:underline">
+                All student tools
               </Link>
               <Link href="/faculty" className="text-ink-soft hover:text-ink hover:underline">
                 Faculty directory

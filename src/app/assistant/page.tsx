@@ -16,7 +16,9 @@ const EXAMPLES = [
   "Kya difference hai process aur thread mein?",
 ];
 
-export default async function AssistantPage() {
+export default async function AssistantPage({ searchParams }: PageProps<"/assistant">) {
+  const query = await searchParams;
+  const initialQuestion = typeof query.q === "string" ? query.q.slice(0, 1000) : "";
   const [session, courses] = await Promise.all([
     getSession(),
     listCourses("", DEFAULT_UNIVERSITY),
@@ -51,7 +53,7 @@ export default async function AssistantPage() {
             Accounts keep the assistant free for everyone by limiting daily use.
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
-            <Link href="/login?next=%2Fassistant" className="btn">
+            <Link href={`/login?next=${encodeURIComponent(initialQuestion ? `/assistant?q=${initialQuestion}` : "/assistant")}`} className="btn">
               Sign in
             </Link>
             <Link href="/login?mode=signup&next=%2Fassistant" className="btn btn-quiet">
@@ -69,6 +71,7 @@ export default async function AssistantPage() {
         <AskForm
           courses={courses.map((c) => ({ id: c.id, label: `${c.code} ${c.title}` }))}
           placeholder={EXAMPLES[0]}
+          initialQuestion={initialQuestion}
         />
       )}
     </div>

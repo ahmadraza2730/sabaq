@@ -13,10 +13,12 @@ export function AskForm({
   courseId,
   courses,
   placeholder = "Such as: What is the difference between a stack and a queue?",
+  initialQuestion = "",
 }: {
   courseId?: string;
   courses?: { id: string; label: string }[];
   placeholder?: string;
+  initialQuestion?: string;
 }) {
   const [history, setHistory] = useState<Exchange[]>([]);
   const [pending, setPending] = useState(false);
@@ -66,6 +68,7 @@ export function AskForm({
             minLength={5}
             maxLength={1000}
             rows={4}
+            defaultValue={initialQuestion}
             placeholder={placeholder}
             className="field"
             onKeyDown={(e) => {

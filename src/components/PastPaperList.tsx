@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import type { PastPaper, PastPaperKind } from "@/lib/pastPapers";
+import { SaveOfflineButton } from "@/components/OfflinePapers";
 
 const KINDS: PastPaperKind[] = ["Final", "Mid", "Sessional II", "Sessional I", "Quiz", "Assignment", "Other", "Course outline"];
 
@@ -160,7 +161,10 @@ export function PastPaperList({ papers, showFolder = false }: { papers: PastPape
                       {showFolder && <Badge>{p.folder}</Badge>}
                     </span>
                   </span>
-                  <span className="flex gap-2 text-sm">
+                  <span className="flex flex-wrap gap-2 text-sm">
+                    <SaveOfflineButton
+                      paper={{ url: p.rawUrl, name: p.name, course: p.folder, term: p.term, ext: p.ext }}
+                    />
                     <a href={p.viewUrl} target="_blank" rel="noopener noreferrer" className="btn btn-quiet h-8 px-3 py-0">
                       View
                     </a>

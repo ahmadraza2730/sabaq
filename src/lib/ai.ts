@@ -37,20 +37,86 @@ async function openAiCompatible(
   token: string,
   model: string,
   user: string,
+  options: { system?: string; maxTokens?: number; timeoutMs?: number } = {},
 ): Promise<Response> {
   return fetch(url, {
-    signal: AbortSignal.timeout(15000),
+    signal: AbortSignal.timeout(options.timeoutMs ?? 15000),
     method: "POST",
     headers: { authorization: `Bearer ${token}`, "content-type": "application/json" },
     body: JSON.stringify({
       model,
-      max_tokens: 1000,
+      max_tokens: options.maxTokens ?? 1000,
       messages: [
-        { role: "system", content: SYSTEM_PROMPT },
+        { role: "system", content: options.system ?? SYSTEM_PROMPT },
         { role: "user", content: user },
       ],
     }),
   });
+}
+
+/**
+ * One-off generation with its own instructions (used by the mock exam
+ * builder). Same providers and fallbacks as the study assistant.
+ */
+export async function completeText(
+  system: string,
+  user: string,
+  options: { maxTokens?: number; timeoutMs?: number } = {},
+): Promise<string> {
+  const maxTokens = options.maxTokens ?? 3000;
+  const timeoutMs = options.timeoutMs ?? 40000;
+
+  if (process.env.ANTHROPIC_API_KEY) {
+    const response = await fetch("https://api.anthropic.com/v1/messages", {
+      signal: AbortSignal.timeout(timeoutMs),
+      method: "POST",
+      headers: {
+        "x-api-key": process.env.ANTHROPIC_API_KEY,
+        "anthropic-version": "2023-06-01",
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({ model: ANTHROPIC_MODEL, max_tokens: maxTokens, system, messages: [{ role: "user", content: user }] }),
+    });
+    if (!response.ok) throw new Error("The generator is busy. Try again in a minute.");
+    const json = (await response.json()) as { content: { type: string; text?: string }[] };
+    return json.content.map((b) => b.text ?? "").join("\n").trim();
+  }
+
+  if (process.env.GEMINI_API_KEY) {
+    for (const model of [...new Set(GEMINI_MODELS)]) {
+      let response: Response;
+      try {
+        response = await openAiCompatible(
+          "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+          process.env.GEMINI_API_KEY,
+          model,
+          user,
+          { system, maxTokens, timeoutMs },
+        );
+      } catch (error) {
+        console.error("Gemini request timed out", model, error);
+        continue;
+      }
+      if (response.ok) {
+        const text = await readChoice(response);
+        if (text) return text;
+        continue;
+      }
+      const detail = await response.text();
+      console.error("Gemini request failed", model, response.status, detail);
+      if (response.status === 401 || response.status === 403) throw new Error(NOT_SET_UP);
+    }
+    throw new Error("The generator is busy. Try again in a minute.");
+  }
+
+  const token = process.env.AI_GATEWAY_API_KEY || (await getVercelOidcToken());
+  const response = await openAiCompatible("https://ai-gateway.vercel.sh/v1/chat/completions", token, GATEWAY_MODEL, user, {
+    system,
+    maxTokens,
+    timeoutMs,
+  });
+  if (!response.ok) throw new Error("The generator is busy. Try again in a minute.");
+  return readChoice(response);
 }
 
 async function readChoice(response: Response) {

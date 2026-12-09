@@ -127,7 +127,7 @@ const TABS = [
   { href: "/", label: "Home", d: "M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" },
   { href: "/u/fast-nuces", label: "Courses", d: "M4 5h7v14H4zM13 5h7v14h-7z" },
   { href: "/past-papers", label: "Papers", d: "M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6" },
-  { href: "/practice", label: "Practice", d: "M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" },
+  { href: "/tools", label: "Tools", d: "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" },
   { href: "/tasks", label: "My work", d: "M5 5h14v16H5zM9 3v4M15 3v4M8 12l2.5 2.5L16 9" },
 ];
 

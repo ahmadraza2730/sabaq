@@ -41,6 +41,8 @@ export type PastPaper = {
   source: PaperSource;
   viewUrl: string;
   downloadUrl: string;
+  /** Direct file URL that allows cross-origin reads, for saving offline. */
+  rawUrl: string;
 };
 
 type RawPaper = { s: number; p: string; c: string; k: string; t: string | null; y: number | null; sol: number; lab: number };
@@ -124,6 +126,7 @@ export async function listPastPapers(): Promise<PastPaper[]> {
         source,
         viewUrl: `${source.url}/blob/${source.branch}/${path}`,
         downloadUrl: `${source.url}/raw/${source.branch}/${path}`,
+        rawUrl: `https://raw.githubusercontent.com/${source.repo}/${source.branch}/${path}`,
       };
     })
     .sort(sortPapers);
