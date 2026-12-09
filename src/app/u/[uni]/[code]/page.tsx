@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArchiveCredit } from "@/components/PaperCredit";
 import { PastPaperList } from "@/components/PastPaperList";
 import { ResourceLine } from "@/components/ResourceLine";
 import { pastPapersForCourse } from "@/lib/pastPapers";
@@ -70,7 +69,9 @@ export default async function CourseFilesPage({ params, searchParams }: Props) {
             <h2 className="font-display text-2xl font-bold">
               Past papers <span className="text-base font-normal tabular-nums text-ink-soft">{archive.length}</span>
             </h2>
-            <ArchiveCredit papers={archive} />
+            <Link href={`/past-papers/${archive[0].slug}`} className="text-sm font-semibold text-ultra hover:underline">
+              Open in past papers
+            </Link>
           </div>
           <PastPaperList papers={archive} />
         </section>

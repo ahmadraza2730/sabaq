@@ -134,7 +134,7 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
 
   return (
     <div className="grid gap-6">
-      <Panel title="This semester's GPA" note="Pick the grade you got or expect in each course. Your numbers stay in this browser.">
+      <Panel title="This semester's GPA" note="Pick the grade you got or expect in each course.">
         <div className="grid gap-2">
           <div className="hidden grid-cols-[1fr_5rem_6rem_2rem] gap-2 text-xs font-semibold text-ink-soft sm:grid">
             <span>Course</span>
@@ -143,7 +143,7 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
             <span />
           </div>
           {rows.map((r, i) => (
-            <div key={r.id} className="grid grid-cols-[1fr_4rem_5.5rem_2rem] items-center gap-2 sm:grid-cols-[1fr_5rem_6rem_2rem]">
+            <div key={r.id} className="grid grid-cols-[1fr_3.5rem_6rem_1.5rem] items-center gap-2 sm:grid-cols-[1fr_5rem_6rem_2rem]">
               <input
                 aria-label={`Course ${i + 1} name`}
                 value={r.name}
@@ -163,7 +163,7 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
               >
                 {GRADES.map(([g, p]) => (
                   <option key={g} value={g}>
-                    {g} ({p.toFixed(2)})
+                    {g} {p.toFixed(2)}
                   </option>
                 ))}
               </select>
@@ -200,7 +200,7 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
       </Panel>
 
       <div className="grid gap-6 lg:grid-cols-2">
-        <Panel title="Your CGPA" note="Add your CGPA and credit hours before this semester, from Flex.">
+        <Panel title="Your CGPA" note="From Flex, before this semester.">
           <div className="grid grid-cols-2 gap-3 text-sm">
             <label className="grid gap-1">
               <span className="font-medium">CGPA so far</span>
@@ -217,13 +217,12 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
           </p>
           {doneCredits > 0 && cgpa < 2 && (
             <p role="alert" className="mt-3 rounded border border-margin/50 p-2.5 text-sm text-margin">
-              Below 2.00 means an academic warning at FAST. Three warnings in a row close the admission, so repeat
-              low-grade courses early.
+              Below 2.00 is an academic warning. Repeat low-grade courses early.
             </p>
           )}
         </Panel>
 
-        <Panel title="Reach a target CGPA" note="How well you need to do from here on.">
+        <Panel title="Reach a target CGPA">
           <div className="grid grid-cols-2 gap-3 text-sm">
             <label className="grid gap-1">
               <span className="font-medium">Target CGPA</span>
@@ -235,11 +234,10 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
             </label>
           </div>
           {neededForTarget === null ? (
-            <p className="mt-5 text-sm text-ink-soft">Enter the credit hours you still have to take (a BS has about 130).</p>
+            <p className="mt-5 text-sm text-ink-soft">Enter the credit hours you still have to take.</p>
           ) : neededForTarget > 4 ? (
             <p className="mt-5 text-sm">
-              Not reachable: you would need a GPA of {neededForTarget.toFixed(2)}, above the 4.00 maximum. Repeating
-              low-grade courses can still lift it, since only the latest attempt counts.
+              Not reachable: it needs a GPA of {neededForTarget.toFixed(2)}, above 4.00.
             </p>
           ) : (
             <p className="mt-5">
@@ -252,7 +250,7 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
 
       <Panel
         title="What do I need in the final?"
-        note="Enter each part of the course as your teacher weighted it in the course outline. The final is whatever weight is left."
+        note="Use the weights from your course outline. The final gets whatever is left."
       >
         <div className="grid gap-2">
           <div className="hidden grid-cols-[1fr_5rem_5rem_5rem_2rem] gap-2 text-xs font-semibold text-ink-soft sm:grid">
@@ -291,9 +289,7 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
           <label className="grid gap-1 text-sm">
             <span className="font-medium">Total you are aiming for, out of 100</span>
             <Num label="Target total" value={aim} onChange={setAim} />
-            <span className="text-xs text-ink-soft">
-              FAST mostly grades on a curve, so use the cut-off your teacher shares, or a safe target such as 80.
-            </span>
+
           </label>
           <div>
             <p className="text-sm text-ink-soft">
@@ -311,7 +307,7 @@ export function GpaTools({ starter }: { starter: { name: string; credits: number
                 <span className="stat-number ink-gradient text-5xl tabular-nums">{Math.max(0, final.need).toFixed(0)}%</span>
               </p>
             )}
-            {!final.filled && <p className="mt-2 text-xs text-ink-soft">Parts with no marks yet are counted as zero.</p>}
+
           </div>
         </div>
       </Panel>

@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { MeritCalculator } from "@/components/MeritCalculator";
 import { Reveal } from "@/components/Reveal";
 
@@ -8,8 +7,6 @@ export const metadata: Metadata = {
   description:
     "FAST-NUCES undergraduate admissions in one place: eligibility, merit formula with a calculator, admission test pattern, programs by campus, fees, scholarships and the steps to apply.",
 };
-
-const CHECKED = "10 December 2026";
 
 const CAMPUSES = ["Chiniot-Faisalabad", "Islamabad", "Karachi", "Lahore", "Multan", "Peshawar"] as const;
 
@@ -171,7 +168,7 @@ export default function AdmissionsPage() {
       <section className="grid gap-8 lg:grid-cols-[1.3fr_1fr] lg:items-end">
         <div>
           <p className="font-display text-sm font-bold text-margin">For freshers</p>
-          <h1 className="mt-2 font-display text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-6xl">
+          <h1 className="mt-2 font-display text-4xl font-extrabold leading-[1.04] tracking-tight sm:text-5xl">
             How to get into <span className="ink-gradient">FAST</span>
           </h1>
           <p className="mt-4 max-w-xl text-lg text-ink-soft">
@@ -190,8 +187,7 @@ export default function AdmissionsPage() {
         <aside className="sheet sheet-tight p-5 pl-7">
           <h2 className="font-display text-lg font-bold">When to apply</h2>
           <p className="mt-1 text-sm text-ink-soft">
-            Dates for Fall 2027 are not out yet. Last year&apos;s cycle ran like this, so plan around late May to
-            June:
+            Fall 2027 dates are not out yet. Last year&apos;s dates:
           </p>
           <dl className="mt-3 grid gap-1.5 text-sm">
             {SCHEDULE_2026.map(([k, v]) => (
@@ -201,14 +197,6 @@ export default function AdmissionsPage() {
               </div>
             ))}
           </dl>
-          <a
-            href="https://nu.edu.pk/Admissions/Schedule"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="ink-link mt-3 inline-block text-sm font-semibold"
-          >
-            Check the official schedule
-          </a>
         </aside>
       </section>
 
@@ -277,18 +265,13 @@ export default function AdmissionsPage() {
                     HSSC {e.weights[1]}%
                   </span>
                   <span style={{ width: `${e.weights[2]}%` }} className="grid place-items-center bg-ink text-sheet">
-                    {e.weights[2]}%
+                    SSC {e.weights[2]}%
                   </span>
                 </div>
-                <p className="mt-1 text-right text-[11px] text-ink-soft">last part: Matric</p>
               </div>
             </article>
           ))}
         </div>
-        <p className="mt-4 max-w-3xl text-sm text-ink-soft">
-          HSSC marks are taken from Part I and II, or Part I alone if Part II is not out when the merit list is
-          made. A- and O-level students use the percentage on their IBCC equivalence certificate.
-        </p>
       </section>
 
       <section id="calculator" className="mt-16 scroll-mt-32">
@@ -327,7 +310,6 @@ export default function AdmissionsPage() {
           </div>
           <div>
             <h3 className="font-display text-lg font-bold">What to revise</h3>
-            <p className="text-sm text-ink-soft">Sabaq&apos;s suggestions for each section, based on the FSc syllabus.</p>
             <ul className="mt-3 grid gap-3 text-sm">
               {REVISE.map((r) => (
                 <li key={r.title}>
@@ -441,12 +423,6 @@ export default function AdmissionsPage() {
             </li>
           ))}
         </ul>
-        <p className="mt-3 text-sm text-ink-soft">
-          Community scholarships (Memon, Bohra, Aga Khan Foundation and others) are also accepted.{" "}
-          <a href="https://nu.edu.pk/Admissions/Scholarship" target="_blank" rel="noopener noreferrer" className="ink-link font-semibold text-ink">
-            Full scholarship rules
-          </a>
-        </p>
       </section>
 
       <section id="faq" className="mt-16 scroll-mt-32">
@@ -467,7 +443,7 @@ export default function AdmissionsPage() {
       <section className="mt-16 grid gap-6 lg:grid-cols-[1.3fr_1fr]">
         <div>
           <h2 className="font-display text-2xl font-bold">Admissions offices</h2>
-          <p className="mt-1 text-sm text-ink-soft">Monday to Friday, 8 am to 4 pm. Main office: admissions@nu.edu.pk</p>
+          <p className="mt-1 text-sm text-ink-soft">Monday to Friday, 8 am to 4 pm.</p>
           <ul className="sheet mt-4">
             {CONTACTS.map(([campus, email, phone]) => (
               <li key={campus} className="line">
@@ -482,42 +458,12 @@ export default function AdmissionsPage() {
             ))}
           </ul>
         </div>
-        <div className="text-sm text-ink-soft">
-          <h2 className="font-display text-2xl font-bold text-ink">Once you are in</h2>
-          <p className="mt-2">
-            Sabaq has your whole roadmap waiting: notes and past papers for every first-semester course, a C++
-            compiler for Programming Fundamentals practice, and the faculty directory.
-          </p>
-          <div className="mt-4 flex flex-wrap gap-2">
-            <Link href="/u/fast-nuces#semester-1" className="btn btn-quiet h-9 px-3 py-0">
-              Semester 1 courses
-            </Link>
-            <Link href="/practice" className="btn btn-quiet h-9 px-3 py-0">
-              PF practice
-            </Link>
-            <Link href="/faculty" className="btn btn-quiet h-9 px-3 py-0">
-              Faculty
-            </Link>
-          </div>
-          <p className="mt-6">
-            Taken from FAST&apos;s official pages on {CHECKED}:{" "}
-            {[
-              ["eligibility", "https://nu.edu.pk/Admissions/EligibilityCriteria"],
-              ["schedule", "https://nu.edu.pk/Admissions/Schedule"],
-              ["test pattern", "https://nu.edu.pk/Admissions/TestPattern"],
-              ["fees", "https://nu.edu.pk/Admissions/FeeStructure"],
-              ["programs", "https://nu.edu.pk/Degree-Programs"],
-              ["FAQ", "https://nu.edu.pk/Admissions/FAQ"],
-            ].map(([label, href], i) => (
-              <span key={href}>
-                {i > 0 && ", "}
-                <a href={href} target="_blank" rel="noopener noreferrer" className="ink-link font-semibold text-ink">
-                  {label}
-                </a>
-              </span>
-            ))}
-            . Rules can change each year, so confirm on nu.edu.pk before you apply.
-          </p>
+        <div className="sheet sheet-tight flex flex-col justify-center p-5 pl-7">
+          <p className="font-display text-xl font-bold">Ready to apply?</p>
+          <p className="mt-1 text-sm text-ink-soft">Rules can change each year, so check nu.edu.pk before you pay.</p>
+          <a href="https://admissions.nu.edu.pk" target="_blank" rel="noopener noreferrer" className="btn mt-4 self-start">
+            Open the admissions portal
+          </a>
         </div>
       </section>
     </div>

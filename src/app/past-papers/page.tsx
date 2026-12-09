@@ -3,7 +3,7 @@ import Link from "next/link";
 import { one } from "@/components/ErrorNote";
 import { PastPaperList } from "@/components/PastPaperList";
 import { Reveal } from "@/components/Reveal";
-import { PAPER_SOURCES, PAPERS_UPDATED, listPaperCourses, listPastPapers, type PaperCourse } from "@/lib/pastPapers";
+import { listPaperCourses, listPastPapers, type PaperCourse } from "@/lib/pastPapers";
 
 export const metadata: Metadata = {
   title: "FAST past papers",
@@ -13,23 +13,21 @@ export const metadata: Metadata = {
 
 function CourseCard({ c }: { c: PaperCourse }) {
   return (
-    <li className="lift sheet sheet-tight relative p-4 pl-6">
+    <li className="lift sheet sheet-tight relative flex flex-col p-4 pl-6">
       <Link href={`/past-papers/${c.slug}`} className="font-display text-base font-bold leading-snug after:absolute after:inset-0 after:content-['']">
         {c.name}
       </Link>
       <span className="mt-0.5 block text-xs text-ink-soft">
-        {[c.code, c.newest ? `to ${c.newest}` : null].filter(Boolean).join(" · ")}
+        {c.code ?? "Elective"}
       </span>
-      <span className="mt-3 flex items-baseline gap-3">
+      <span className="mt-auto flex items-baseline gap-3 pt-3">
         <span className="stat-number ink-gradient text-3xl tabular-nums">{c.count}</span>
         <span className="text-sm text-ink-soft">
           {c.count === 1 ? "paper" : "papers"}
           {c.solved > 0 && <>, {c.solved} solved</>}
         </span>
       </span>
-      {c.campuses.length > 0 && (
-        <span className="mt-2 block text-xs text-ink-soft">{c.campuses.join(", ")}</span>
-      )}
+
     </li>
   );
 }
@@ -59,26 +57,21 @@ export default async function PastPapersPage({ searchParams }: PageProps<"/past-
   const others = shownCourses.filter((c) => c.semester === null);
 
   const solved = papers.filter((p) => p.solution).length;
-  const campuses = new Set(papers.map((p) => p.campus).filter(Boolean));
-  const perSource = new Map<string, number>();
-  for (const p of papers) perSource.set(p.source.repo, (perSource.get(p.source.repo) ?? 0) + 1);
 
   return (
     <div className="pt-10">
-      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
+      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
         FAST <span className="ink-gradient">past papers</span>
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">
-        Sessionals, mids, finals and quizzes from {PAPER_SOURCES.length} student archives, sorted by course.
-        Copies of the same file in different archives are shown once.
+        Sessionals, mids, finals and quizzes for every course, many with solutions.
       </p>
 
-      <Reveal as="ul" className="mt-7 grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <Reveal as="ul" className="mt-7 grid grid-cols-3 gap-3">
         {[
           [papers.length.toLocaleString("en-US"), "papers and quizzes"],
           [solved.toLocaleString("en-US"), "with solutions"],
           [String(courses.length), "courses"],
-          [String(campuses.size), "campuses named"],
         ].map(([value, label]) => (
           <li key={label} className="spot sheet sheet-tight relative p-4 pl-6">
             <span className="stat-number ink-gradient block text-3xl sm:text-4xl">{value}</span>
@@ -148,8 +141,8 @@ export default async function PastPapersPage({ searchParams }: PageProps<"/past-
 
       {others.length > 0 && (
         <section id="electives" className="mt-12 scroll-mt-24">
-          <h2 className="font-display text-3xl font-bold">Electives and other courses</h2>
-          <p className="mb-4 mt-1 text-ink-soft">Courses that are not in a Sabaq roadmap yet.</p>
+          <h2 className="mb-4 font-display text-3xl font-bold">Electives and other courses</h2>
+
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {others
               .sort((a, b) => a.name.localeCompare(b.name))
@@ -159,29 +152,6 @@ export default async function PastPapersPage({ searchParams }: PageProps<"/past-
           </ul>
         </section>
       )}
-
-      <section id="sources" className="mt-16 scroll-mt-24">
-        <h2 className="font-display text-2xl font-bold">Where these papers come from</h2>
-        <p className="mt-1 max-w-2xl text-ink-soft">
-          Every paper stays in the GitHub archive that collected it, and opens there. Thank the students who
-          keep them, and add your own papers to their archives. Index updated {PAPERS_UPDATED}.
-        </p>
-        <ul className="sheet mt-4">
-          {PAPER_SOURCES.filter((s) => perSource.get(s.repo))
-            .sort((a, b) => (perSource.get(b.repo) ?? 0) - (perSource.get(a.repo) ?? 0))
-            .map((s) => (
-              <li key={s.repo} className="line">
-                <span className="in-margin text-sm font-semibold tabular-nums">{perSource.get(s.repo)}</span>
-                <span className="flex flex-wrap items-baseline justify-between gap-x-4">
-                  <a href={s.url} target="_blank" rel="noopener noreferrer" className="break-all font-medium hover:text-ultra">
-                    {s.repo}
-                  </a>
-                  <span className="text-sm text-ink-soft">{s.campus ?? "Campus not stated"}</span>
-                </span>
-              </li>
-            ))}
-        </ul>
-      </section>
     </div>
   );
 }

@@ -48,7 +48,7 @@ const TOOLS = [
   {
     label: "Past papers",
     title: "2,300+ FAST sessionals, mids, finals and quizzes",
-    text: "Gathered from 22 student archives across Islamabad, Karachi, Lahore and Chiniot-Faisalabad, sorted onto each course page, many with solutions.",
+    text: "Sorted onto every course page, many with solutions.",
     href: "/past-papers",
   },
   {
@@ -140,13 +140,12 @@ export default async function Home({ searchParams }: PageProps<"/">) {
             <span className="hi">
               <WordCycle words={["notes", "past papers", "slides", "lab tasks", "answers"]} />
             </span>
-            <Scramble text=", sorted by course." delay={200} className="ink-gradient" />
+            <br />
+            <Scramble text="sorted by course." delay={200} className="ink-gradient" />
           </h1>
           <p className="mt-5 max-w-xl text-lg text-ink-soft">
-            Built for FAST-NUCES students in BS CS, SE, AI, DS and Cyber
-            Security, across all six campuses: find what your seniors already
-            wrote, keep track of what is due, and ask the study assistant when
-            you are stuck.
+            Everything a FAST semester needs: notes and past papers, due dates,
+            practice and a study assistant.
           </p>
 
           <form
@@ -170,7 +169,7 @@ export default async function Home({ searchParams }: PageProps<"/">) {
             aria-label="Jump to a semester"
             className="mt-5 flex flex-wrap items-center gap-1.5 text-sm"
           >
-            <span className="mr-1 text-ink-soft">Jump to semester</span>
+            <span className="mr-1 w-full text-ink-soft sm:w-auto">Jump to semester</span>
             {[1, 2, 3, 4, 5, 6, 7, 8].map((n) => (
               <Link
                 key={n}

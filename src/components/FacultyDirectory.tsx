@@ -93,7 +93,7 @@ function Card({ p, campus }: { p: FacultyMember; campus: CampusInfo }) {
             </a>
           </span>
         ) : (
-          <span className="text-ink-soft">No university email listed</span>
+          <span className="text-ink-soft">Email not listed</span>
         )}
         <span className="mt-1 flex flex-wrap gap-x-4 text-xs text-ink-soft">
           {p.x && <span>Ext. {p.x}</span>}
@@ -229,7 +229,7 @@ export function FacultyDirectory({
               onChange={(e) => reset(() => setOnlyHeads(e.target.checked))}
               className="size-4 accent-[var(--color-ultra)]"
             />
-            Heads of department and school
+            Heads only
           </label>
           <label className="flex cursor-pointer items-center gap-2 font-semibold">
             <input
@@ -238,7 +238,7 @@ export function FacultyDirectory({
               onChange={(e) => reset(() => setOnlySupervisors(e.target.checked))}
               className="size-4 accent-[var(--color-ultra)]"
             />
-            HEC approved PhD supervisors
+            PhD supervisors only
           </label>
           <span className="ml-auto text-ink-soft" aria-live="polite">
             {results.length} {results.length === 1 ? "person" : "people"}
@@ -248,7 +248,7 @@ export function FacultyDirectory({
 
       {results.length === 0 ? (
         <p className="mt-8 text-ink-soft">
-          Nobody matches. Try fewer words, or set the campus to All.
+          No one matches. Try fewer words or another campus.
         </p>
       ) : (
         <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">

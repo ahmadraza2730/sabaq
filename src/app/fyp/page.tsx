@@ -73,12 +73,11 @@ export default async function FypPage({ searchParams }: PageProps<"/fyp">) {
 
   return (
     <div className="pt-10">
-      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
+      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
         FYP <span className="ink-gradient">corner</span>
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">
-        Your final year project, start to finish: when it happens, ideas to start from, what a proposal needs, who
-        can supervise, and where to find teammates.
+        Ideas, a timeline, a proposal checklist and supervisors for your final year project.
       </p>
 
       <section className="mt-10 grid gap-3 md:grid-cols-4">
@@ -103,10 +102,6 @@ export default async function FypPage({ searchParams }: PageProps<"/fyp">) {
             Find FYP teammates
           </Link>
         </div>
-        <p className="mt-1 max-w-2xl text-ink-soft">
-          Starting points, each sized for a team of three over two semesters. Make one your own: pick a real user and
-          talk to them before you write the proposal.
-        </p>
         <nav aria-label="Idea areas" className="mt-4 flex flex-wrap gap-1.5 text-sm">
           <Link href={`/fyp?campus=${campus}`} scroll={false} className={`rounded border px-2.5 py-1 font-semibold ${!area ? "border-transparent bg-ink text-sheet" : "border-rule bg-sheet hover:border-ultra"}`}>
             All
@@ -145,10 +140,7 @@ export default async function FypPage({ searchParams }: PageProps<"/fyp">) {
         </div>
         <div>
           <h2 className="font-display text-2xl font-bold">Possible supervisors</h2>
-          <p className="mt-1 text-sm text-ink-soft">
-            Faculty with a PhD in computing and engineering departments, HEC approved PhD supervisors first. Read
-            their research on the official profile before you write to them.
-          </p>
+          <p className="mt-1 text-sm text-ink-soft">Read their research on their profile before you write.</p>
           <nav aria-label="Campus" className="mt-3 flex flex-wrap gap-1.5 text-sm">
             {(Object.keys(CAMPUS_INFO) as CampusCode[]).map((c) => (
               <Link

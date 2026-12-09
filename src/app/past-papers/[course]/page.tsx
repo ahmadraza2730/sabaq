@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArchiveCredit } from "@/components/PaperCredit";
 import { PastPaperList } from "@/components/PastPaperList";
 import { listPaperCourses, pastPapersBySlug } from "@/lib/pastPapers";
 
@@ -41,13 +40,14 @@ export default async function CoursePapersPage({ params }: Props) {
       <h1 className="mt-2 font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
         {info.name} <span className="ink-gradient">past papers</span>
       </h1>
-      <p className="mt-3 max-w-2xl text-lg text-ink-soft">
-        {info.count} {info.count === 1 ? "paper" : "papers"}
-        {info.solved > 0 && <>, {info.solved} with solutions</>}
-        {info.campuses.length > 0 && <>, from {info.campuses.join(", ")}</>}.
-      </p>
       <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
-        <ArchiveCredit papers={papers} />
+        <p className="text-lg text-ink-soft">
+          {info.count} {info.count === 1 ? "paper" : "papers"}
+          {info.solved > 0 && <>, {info.solved} with solutions</>}
+        </p>
+        <Link href={`/mock?course=${info.slug}`} className="btn h-9 px-3 py-0 text-sm">
+          Take a mock exam
+        </Link>
         {info.code && (
           <Link href={`/u/fast-nuces/${info.code}`} className="btn btn-quiet h-9 px-3 py-0 text-sm">
             {info.code} course page

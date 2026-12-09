@@ -6,7 +6,7 @@ export const metadata: Metadata = { title: "Saved papers" };
 export default function SavedPage() {
   return (
     <div className="pt-10">
-      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
+      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
         Saved <span className="ink-gradient">papers</span>
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">

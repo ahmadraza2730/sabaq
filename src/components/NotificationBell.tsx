@@ -143,7 +143,7 @@ export function NotificationBell() {
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-label={unread ? `Notifications, ${unread} unread` : "Notifications"}
-        className="relative grid size-9 place-items-center rounded border border-rule bg-sheet hover:border-ultra"
+        className="relative grid size-9 place-items-center rounded-lg border border-rule bg-sheet hover:border-ultra"
       >
         <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
           <path

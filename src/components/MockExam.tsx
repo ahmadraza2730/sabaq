@@ -92,11 +92,7 @@ export function MockExam({ courses, signedIn, initialSlug }: { courses: Course[]
             Sign in to start
           </Link>
         )}
-        {course && (
-          <p className="text-xs text-ink-soft sm:col-span-3">
-            Built from {Math.min(3, course.count)} real {course.name} papers in the archive. Takes about 20 to 40 seconds.
-          </p>
-        )}
+        <p className="text-xs text-ink-soft sm:col-span-3">Takes about half a minute. Up to six a day.</p>
       </div>
 
       {error && (
@@ -105,11 +101,7 @@ export function MockExam({ courses, signedIn, initialSlug }: { courses: Course[]
         </p>
       )}
 
-      {loading && (
-        <div className="sheet sheet-tight p-6 pl-8 text-ink-soft">
-          Reading past papers and writing a fresh one in the same style…
-        </div>
-      )}
+      {loading && <div className="sheet sheet-tight p-6 pl-8 text-ink-soft">Writing your paper…</div>}
 
       {paper && (
         <article className="sheet p-6 pl-8 sm:pl-32">
@@ -145,8 +137,7 @@ export function MockExam({ courses, signedIn, initialSlug }: { courses: Course[]
 
           <h2 className="font-display text-2xl font-bold">{paper.title}</h2>
           <p className="mt-1 text-sm text-ink-soft">
-            {paper.minutes} minutes · {paper.totalMarks} marks · Mock paper written by Sabaq&apos;s assistant from real FAST
-            papers. Check answers against your notes.
+            {paper.minutes} minutes · {paper.totalMarks} marks
           </p>
           {paper.instructions && <p className="mt-3 text-sm">{paper.instructions}</p>}
 
@@ -186,19 +177,18 @@ export function MockExam({ courses, signedIn, initialSlug }: { courses: Course[]
             ))}
           </ol>
 
-          <div className="mt-8 border-t border-rule pt-4 text-sm text-ink-soft">
-            <p className="font-semibold text-ink">Real papers it was based on</p>
-            <ul className="mt-1 grid gap-1">
+          <details className="mt-8 border-t border-rule pt-4 text-sm text-ink-soft">
+            <summary className="cursor-pointer font-semibold">Based on {paper.sources.length} past papers</summary>
+            <ul className="mt-2 grid gap-1">
               {paper.sources.map((s) => (
                 <li key={s.url}>
                   <a href={s.url} target="_blank" rel="noopener noreferrer" className="ink-link">
                     {s.name}
                   </a>
-                  {s.term && <> · {s.term}</>}
                 </li>
               ))}
             </ul>
-          </div>
+          </details>
         </article>
       )}
     </div>

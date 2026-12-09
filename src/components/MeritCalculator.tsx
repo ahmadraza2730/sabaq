@@ -141,8 +141,7 @@ export function MeritCalculator() {
           </p>
         )}
         <p className="mt-4 text-xs text-ink-soft">
-          FAST sets the cut-off each year after the test, separately for each campus and program, and does not
-          publish it in advance. Use this to see which part of your aggregate to work on.
+          FAST sets cut-offs each year after the test, per campus and program.
         </p>
       </div>
     </div>

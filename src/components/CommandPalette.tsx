@@ -249,14 +249,14 @@ export function SearchButton() {
     <button
       type="button"
       onClick={() => window.dispatchEvent(new Event("sabaq:search"))}
-      className="flex h-9 cursor-pointer items-center gap-2 rounded border border-rule bg-sheet/70 px-2.5 text-sm text-ink-soft hover:border-ultra hover:text-ink"
+      className="flex h-9 cursor-pointer items-center gap-2 rounded-lg border border-rule bg-sheet/70 px-2.5 text-sm text-ink-soft hover:border-ultra hover:text-ink"
       aria-label="Search Sabaq (Ctrl K)"
     >
       <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
         <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" strokeWidth="2" />
         <path d="M20 20l-4-4" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
       </svg>
-      <span className="hidden lg:inline">Search</span>
+      <span className="hidden xl:inline">Search</span>
       <kbd className="hidden rounded border border-rule px-1 text-[11px] xl:inline">Ctrl K</kbd>
     </button>
   );

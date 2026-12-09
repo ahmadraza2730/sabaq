@@ -29,13 +29,11 @@ export default async function GpaPage() {
 
   return (
     <div className="pt-10">
-      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
+      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
         GPA <span className="ink-gradient">calculator</span>
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">
-        Your semester GPA, your CGPA, the GPA you need to reach a target, and what you need in the final, on
-        FAST&apos;s grading scale.
-        {starter.length > 0 && <> Your semester {profile?.current_semester} courses are filled in.</>}
+        Semester GPA, CGPA, and the marks you need in the final, on FAST&apos;s grading scale.
       </p>
 
       <div className="mt-8 grid gap-6 lg:grid-cols-[1fr_16rem] lg:items-start">
@@ -52,20 +50,7 @@ export default async function GpaPage() {
               ))}
             </tbody>
           </table>
-          <ul className="mt-3 grid gap-1.5 text-xs text-ink-soft">
-            <li>D is the lowest pass. FA is a fail for short attendance.</li>
-            <li>W and I grades are not counted in the GPA.</li>
-            <li>If you repeat a course, only the latest grade counts, even if it is lower.</li>
-            <li>A BS needs a CGPA of at least 2.00 to avoid a warning and to graduate.</li>
-          </ul>
-          <a
-            href="https://nu.edu.pk/Student/Grading"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="ink-link mt-3 inline-block text-xs font-semibold"
-          >
-            FAST grading rules
-          </a>
+          <p className="mt-3 text-xs text-ink-soft">D is the lowest pass. Below 2.00 CGPA is a warning.</p>
         </aside>
       </div>
     </div>

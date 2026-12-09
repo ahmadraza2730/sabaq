@@ -42,7 +42,7 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
   if (!session) {
     return (
       <div className="pt-10">
-        <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
+        <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
           Timetable and <span className="ink-gradient">attendance</span>
         </h1>
         <p className="mt-3 max-w-xl text-lg text-ink-soft">
@@ -76,12 +76,11 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
 
   return (
     <div className="pt-10">
-      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
+      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
         Timetable and <span className="ink-gradient">attendance</span>
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">
-        FAST expects every class, and only up to 20% absence can be excused. Mark each class here and see how many
-        you have left.
+        Your classes, and how many absences you have left in each course.
       </p>
 
       {error && (
@@ -154,10 +153,7 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
       {summary.length > 0 && (
         <section className="mt-10">
           <h2 className="font-display text-2xl font-bold">Absences left</h2>
-          <p className="mt-1 text-sm text-ink-soft">
-            Counted over a {SEMESTER_WEEKS}-week semester, with {Math.round(ABSENCE_LIMIT * 100)}% allowed. Ask your
-            teacher if a class was cancelled, since that changes the total.
-          </p>
+          <p className="mt-1 text-sm text-ink-soft">Up to {Math.round(ABSENCE_LIMIT * 100)}% of a {SEMESTER_WEEKS}-week semester.</p>
           <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {summary.map((s) => {
               const tone = s.left < 0 ? "text-margin" : s.left <= 1 ? "text-ultra-2" : "text-ok";
@@ -192,7 +188,7 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
       <section className="mt-10">
         <h2 className="font-display text-2xl font-bold">Your week</h2>
         {entries.length === 0 ? (
-          <p className="mt-2 text-ink-soft">Add your first class below. It takes a minute for the whole week.</p>
+          <p className="mt-2 text-ink-soft">Add your first class below.</p>
         ) : (
           <div className="mt-4 grid gap-3 sm:grid-cols-3 lg:grid-cols-5">
             {days.map((d) => (
@@ -256,7 +252,6 @@ export default async function TimetablePage({ searchParams }: PageProps<"/timeta
         {entries.length > 0 && (
           <form action={markAttendanceForm} className="sheet sheet-tight grid content-start gap-3 p-5 pl-7 text-sm">
             <h2 className="font-display text-xl font-bold">Mark an earlier class</h2>
-            <p className="text-ink-soft">Forgot a day? Mark it here.</p>
             <label className="grid gap-1">
               <span className="font-medium">Class</span>
               <select name="entry_id" required className="field py-2">

@@ -20,7 +20,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      className="grid size-9 cursor-pointer place-items-center rounded border border-rule bg-sheet text-ink hover:border-ink"
+      className="grid size-9 cursor-pointer place-items-center rounded-lg border border-rule bg-sheet text-ink hover:border-ultra"
       aria-label="Switch between light and dark"
       title="Switch between light and dark"
     >

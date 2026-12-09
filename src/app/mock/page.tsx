@@ -26,17 +26,12 @@ export default async function MockPage({ searchParams }: PageProps<"/mock">) {
 
   return (
     <div className="pt-10">
-      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
+      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
         Mock <span className="ink-gradient">exams</span>
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">
-        Pick a course and an exam. Sabaq reads three real past papers and writes you a fresh one in the same style,
-        with a timer and model answers. {usable.length} courses have enough papers.
+        A fresh, timed paper in the style of real FAST papers, with model answers.
       </p>
-      <ul className="mt-4 grid max-w-2xl gap-1 text-sm text-ink-soft">
-        <li>Sit it like the real thing: start the timer, no notes, then check your answers.</li>
-        <li>New questions every time, so you can take as many as you like, up to six a day.</li>
-      </ul>
       <div className="mt-8">
         <MockExam courses={usable} signedIn={Boolean(session)} initialSlug={one(query.course)} />
       </div>

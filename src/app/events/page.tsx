@@ -100,12 +100,11 @@ export default async function EventsPage({ searchParams }: PageProps<"/events">)
 
   return (
     <div className="pt-10">
-      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-6xl">
+      <h1 className="font-display text-4xl font-extrabold tracking-tight sm:text-5xl">
         Events and <span className="ink-gradient">opportunities</span>
       </h1>
       <p className="mt-3 max-w-2xl text-lg text-ink-soft">
-        Competitions, hackathons, workshops, job fairs and internships for FAST students. Add any of them to your
-        calendar in one tap.
+        Competitions, hackathons, job fairs and internships, one tap from your calendar.
       </p>
 
       <nav aria-label="Filter events" className="mt-6 grid gap-2 text-sm">
@@ -136,8 +135,7 @@ export default async function EventsPage({ searchParams }: PageProps<"/events">)
           <h2 className="font-display text-2xl font-bold">Coming up</h2>
           {upcoming.length === 0 ? (
             <p className="mt-3 text-ink-soft">
-              Nothing on the calendar{campus ? ` for ${campus}` : ""} yet. Know of one? Add it, and it goes up once a
-              reviewer checks it.
+              Nothing on the calendar{campus ? ` for ${campus}` : ""} yet. Know of one? Add it.
             </p>
           ) : (
             <ul className="mt-4 grid gap-3">
@@ -147,8 +145,7 @@ export default async function EventsPage({ searchParams }: PageProps<"/events">)
             </ul>
           )}
 
-          <h2 className="mt-12 font-display text-2xl font-bold">FAST&apos;s flagship events</h2>
-          <p className="mt-1 text-sm text-ink-soft">2027 dates are not announced yet. They go on the calendar as soon as the organisers publish them.</p>
+          <h2 className="mt-12 font-display text-2xl font-bold">Flagship events</h2>
           <ul className="mt-4 grid gap-3 sm:grid-cols-3">
             {FLAGSHIPS.map((f) => (
               <li key={f.name} className="lift sheet sheet-tight p-4 pl-6">
@@ -234,7 +231,6 @@ export default async function EventsPage({ searchParams }: PageProps<"/events">)
                 <span className="font-medium">About it</span>
                 <textarea name="description" rows={3} maxLength={1000} className="field" />
               </label>
-              <p className="text-xs text-ink-soft">Times are Pakistan time. A reviewer checks each event before it goes up.</p>
               <button className="btn">Submit event</button>
             </form>
           ) : (
