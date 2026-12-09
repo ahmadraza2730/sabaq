@@ -69,9 +69,14 @@ export default async function PracticePage(props: PageProps<"/practice">) {
             hidden tests.
           </p>
         </div>
-        <Link href="/compiler" className="btn btn-quiet">
-          Open the compiler
-        </Link>
+        <div className="flex flex-wrap gap-2">
+          <Link href="/practice/leetcode" className="btn">
+            All LeetCode problems
+          </Link>
+          <Link href="/compiler" className="btn btn-quiet">
+            Open the compiler
+          </Link>
+        </div>
       </div>
 
       {session ? (

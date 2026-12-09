@@ -28,6 +28,7 @@ const PAGES: Result[] = [
   { group: "Pages", label: "Events", hint: "Competitions, hackathons, internships", href: "/events" },
   { group: "Pages", label: "FYP corner", hint: "Ideas, supervisors, teammates", href: "/fyp" },
   { group: "Pages", label: "Leaderboard", hint: "Practice rankings", href: "/practice/leaderboard" },
+  { group: "Pages", label: "LeetCode problems", hint: "All 4,138, by course and topic", href: "/practice/leetcode" },
   { group: "Pages", label: "Faculty directory", hint: "Emails of every FAST teacher", href: "/faculty" },
   { group: "Pages", label: "How to get into FAST", hint: "Admissions, test and merit", href: "/admissions" },
   { group: "Pages", label: "Upload a file", hint: "Notes, papers, assignments", href: "/upload" },
