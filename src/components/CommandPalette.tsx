@@ -5,8 +5,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
 type Index = {
   courses: { code: string; title: string; uni: string }[];
-  papers: { folder: string; code: string | null; semester: number | null; count: number }[];
+  papers: { folder: string; slug: string; code: string | null; semester: number | null; count: number }[];
   problems: { slug: string; title: string; track: string; difficulty: string }[];
+  faculty?: { n: string; r: string; c: string; campus: string }[];
 };
 
 type Result = { group: string; label: string; hint: string; href: string };
@@ -19,6 +20,8 @@ const PAGES: Result[] = [
   { group: "Pages", label: "Compiler", hint: "C++ and Java", href: "/compiler" },
   { group: "Pages", label: "Study assistant", hint: "Ask anything", href: "/assistant" },
   { group: "Pages", label: "Team finder", hint: "Projects and hackathons", href: "/teams" },
+  { group: "Pages", label: "Faculty directory", hint: "Emails of every FAST teacher", href: "/faculty" },
+  { group: "Pages", label: "How to get into FAST", hint: "Admissions, test and merit", href: "/admissions" },
   { group: "Pages", label: "Upload a file", hint: "Notes, papers, assignments", href: "/upload" },
   { group: "Pages", label: "Courses", hint: "All FAST courses", href: "/u/fast-nuces" },
   { group: "Pages", label: "Your profile", hint: "Roll number and section", href: "/profile" },
@@ -105,7 +108,7 @@ export function CommandPalette() {
           group: "Past papers",
           label: `${p.folder} past papers`,
           hint: `${p.count} ${p.count === 1 ? "paper" : "papers"}`,
-          href: p.code ? `/u/fast-nuces/${p.code}` : `/past-papers?q=${encodeURIComponent(p.folder)}`,
+          href: `/past-papers/${p.slug}`,
         },
         `${p.folder} ${p.code ?? ""} past papers sessional final mid`,
       );
@@ -114,6 +117,18 @@ export function CommandPalette() {
       add(
         { group: "Practice", label: p.title, hint: `${p.track}, ${p.difficulty}`, href: `/practice/${p.slug}` },
         `${p.title} ${p.track} ${p.difficulty} practice`,
+      );
+    }
+    for (const f of index?.faculty ?? []) {
+      add(
+        {
+          group: "Faculty",
+          label: f.n,
+          hint: `${f.r}, ${f.campus}`,
+          href: `/faculty?q=${encodeURIComponent(f.n.replace(/^(Prof\.|Dr\.|Mr\.|Ms\.?|Mrs\.|Engr\.)\s+/gi, ""))}&campus=${f.c}`,
+        },
+        `${f.n} ${f.campus} faculty teacher email`,
+        -1,
       );
     }
     if (!words.length) return all.filter((r) => r.group === "Pages");

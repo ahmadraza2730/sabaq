@@ -1,0 +1,197 @@
+# Karachi. Source: https://khi.nu.edu.pk/ department faculty pages (read 2026-12-10)
+# name|designation|email|phd supervisor|extension|profile slug
+## Computer Science
+Dr. Fahad Samad, PhD|Assistant professor , HoS , HoD (CS)|fahad.samad@nu.edu.pk||134|dr-fahad-samad-phd
+Prof. Dr. Zulfiqar Ali Memon , PhD|Professor & Director|zulfiqar.memon@nu.edu.pk||213|prof-dr-zulfiqar-ali-memon-phd
+Dr. Jawwad A. Shamsi, PhD|Professor & Dean|jawwad.shamsi@nu.edu.pk||218|dr-jawwad-a-shamsi-phd
+Dr. Ghufran Ahmed, PhD|Professor|ghufran.ahmed@nu.edu.pk||233|dr-ghufran-ahmed-phd
+Dr. Nouman Durrani, PhD|Associate Professor & GSC Coordinator|muhammad.nouman@nu.edu.pk||133|dr-nouman-durrani-phd
+Engr. Dr. Fahad Sherwani, PhD|Assistant Professor|fahad.sherwani@nu.edu.pk||219|dr-fahad-sherwani-phd
+Dr. Shakil Ahmed, PhD|Associate Professor|shakil.ahmed@nu.edu.pk|||dr-shakil-ahmed-phd
+Dr. Farrukh Salim Shaikh, PhD|Assistant Professor|farrukh.salim@nu.edu.pk||167|dr-farrukh-salim-shaikh-phd
+Dr. Nasir Uddin , PhD|Assistant Professor|nasir.uddin@nu.edu.pk||164|dr-nasir-uddin-phd
+Dr. Rabia Tabassum|Assistant Professor|rabia.tabassum@nu.edu.pk||235|dr-nausheen-shoaib
+Dr. Usama Antuley|Assistant Professor|usama.antuley@nu.edu.pk||161|dr-usama-antuley
+Engr. Abdul Rahman|Assistant Professor|abdulrahman@nu.edu.pk||236|engr-abdul-rahman
+Mr. Muhammad Jamil|Assistant Professor|m.jamil@nu.edu.pk||245|mr-muhammad-jamil
+Mr. Syed Kashan Hussain Naqvi|Assistant Professor|kashan.hussain@nu.edu.pk||283|mr-shahbaz-siddiqui
+Mr. Ubaid Aftab|Assistant Professor (Adjunct)|ubaid.aftab@nu.edu.pk||225|mr-ubaid-aftab
+Ms. Shahar Bano Husnine|Lecturer|shahar.bano@nu.edu.pk||220|ms-shahar-bano-husnine
+Mr. Basit Ali|Lecturer|basit.jasani@nu.edu.pk||130|mr-basit-ali
+Mr. Syed Zain Ul Hassan|Lecturer|zain.hassan@nu.edu.pk||197|mr-syed-zain-ul-hassan
+Ms. Anaum Hamid|Lecturer|anaum.hamid@nu.edu.pk||237|ms-anaum-hamid
+Ms. Nida Munawar|Lecturer|nida.munawwar@nu.edu.pk||136|ms-nida-munawar
+Ms. Sumaiyah|Lecturer|sumaiyah@nu.edu.pk||266|ms-sumaiyah
+Ms. Mubashra Fayyaz (ON LEAVE)|Lecturer|mubashra.fayyaz@nu.edu.pk||172|ms-mubashra-fayyaz
+Ms. Hajra Ahmed (ON LEAVE)|Lecturer|hajra.ahmed@nu.edu.pk||142|ms-hajra-ahmed
+Mr. Shaheer Ahmad Khan|Lecturer|shaheer.khan@nu.edu.pk||284|mr-shaheer-ahmad-khan
+Engr. Aashir Mahboob|Lecturer|aashir.mahboob@nu.edu.pk||288|engr-aashir-mahboob
+Ms. Abeeha Sattar|Lecturer|abeeha.sattar@nu.edu.pk||160|ms-abeeha-sattar
+Ms. Bakhtawer|Lecturer|bakhtawar.abbasi@nu.edu.pk||136|ms-bakhtawer
+Ms. Javeria Farooq|Lecturer|javeria.farooq@nu.edu.pk||220|ms-javeria-farooq
+Ms. Fizza Aqeel (ON LEAVE)|Lecturer|fizza.aqeel@nu.edu.pk||153|ms-fizza-aqeel
+Ms. Atiya Jokhio|Lecturer|atiya.jokhiyo@nu.edu.pk||399|ms-atiya-jokhio
+Mr. Musawar Ali (On Leave)|Lecturer|musawar.ali@nu.edu.pk|||mr-musawar-ali
+Ms. Yusra Kaleem (ON LEAVE)|Lecturer|yusra.kaleem@nu.edu.pk||280|ms-yusra-kaleem
+Mr. Syed Faisal Ali|Lecturer|faisal.ali@nu.edu.pk||159|mr-syed-faisal-ali
+Mr. Muhammad Kashif|Lecturer|kashif.shaikh@nu.edu.pk||136|mr-muhammad-kashif
+Mr. Ubaidullah|Lecturer|ubaid.ullah.v@nu.edu.pk|||mr-ubaidullah
+Mr. Zulfiqar Ali|Lecturer|zulfiqar.rafique@nu.edu.pk||136|mr-zulfiqar-ali
+Ms. Zainab Asif Jawed|Lecturer|zainab.asif@nu.edu.pk||293|ms-zainab-asif-jawed
+Mr. Ghulam Qadir Bhurgari|Lecturer|ghulam.qadir@nu.edu.pk||284|mr-ghulam-qadir-bhurgari
+Mr. Shafique Rahman|Lecturer|shafique.rehman@nu.edu.pk||284|mr-shafique-rahman
+Mr. Jibran Rasheed Khan|Lecturer|jibran.rasheed@nu.edu.pk|||mr-jibran-rasheed-khan
+Mr. Ghulam Murtaza|Lecturer|ghulam.murtaza@nu.edu.pk|||mr-ghulam-murtaza
+Mr. Abdullah Saud Fatmi|Lecturer|abdullah.saud@nu.edu.pk|||mr-abdullah-saud-fatmi
+Ms. Fatima Gado|Instructor|fatima.gado@nu.edu.pk||293|ms-fatima-gado
+Ms. Hafiza Bushra Sattar|Instructor|bushra.sattar@nu.edu.pk||237|ms-hafiza-bushra-sattar
+Ms Ramsha Iqbal|Instructor|ramsha.iqbal@nu.edu.pk||293|ms-ramsha-iqbal
+Ms. Khadija tul Kubra|Instructor|khadija@nu.edu.pk||293|ms-khadija-tul-kubra
+Ms. Syeda Tehreem Gilani|Instructor|syeda.tehreem@nu.edu.pk||293|ms-syeda-tehreem-gilani
+Mr. Abdullah Shaikh|Instructor|abdullah.shaikh@nu.edu.pk||239|mr-abdullah-shaikh
+Mr. Abdullah Yaqoob|Instructor|abdullah.yaqoob@nu.edu.pk|||mr-abdullah-yaqoob
+Ms. Fareeha Jabeen|Instructor|fareeha.jabeen@nu.edu.pk|||ms-fareeha-jabeen
+Ms. Sadaf Zehra|Instructor|sadaf.zehra@nu.edu.pk|||ms-sadaf-zehra
+Mr. Muhammad Qasim Keeryo|Instructor|qasim.keeryo@nu.edu.pk|||mr-muhammad-qasim-keeryo
+Mr. Osama Tahir|Instructor|osama.tahir@nu.edu.pk|||mr-osama-tahir
+Mr. Sheeraz Iqbal|Instructor|sheeraz.iqbal@nu.edu.pk|||mr-sheeraz-iqbal
+Mr. Muhammad Owais|Instructor|muhammad.owais@nu.edu.pk|||mr-muhammad-owais
+Ms. Izzah Salam|Instructor|izzah.salam@nu.edu.pk|||ms-izzah-salam
+Ms. Seema Hashwani|Instructor|seema.hashwani@nu.edu.pk|||ms-seema-hashwani
+Ms. Saira Ayub|Instructor|saira.ayub@nu.edu.pk|||ms-saira-ayub
+Mr. Riaz Ahmed|Instructor|riaz.ahmed@nu.edu.pk||142|mr-riaz-ahmed
+Mr. Atif Luqman|Instructor|atif.luqman@nu.edu.pk||284|mr-atif-luqman
+## Cyber Security
+Dr. Aqsa Aslam , PhD|Assistant Professor & Incharge|aqsa.aslam@nu.edu.pk||220|dr-aqsa-aslam-phd
+Dr. Sufian Hameed , PhD|Professor|sufian.hameed@nu.edu.pk||297|dr-sufian-hameed-phd
+Mr. Shoaib Raza|Lecturer|shoaib.raza@nu.edu.pk||135|mr-shoaib-raza
+Ms. Rabia Ahmed Ansari|Lecturer|rabia.ansari@nu.edu.pk||293|ms-rabia-ahmed-ansari
+Mr. Abuzar Zafar|Lecturer|abuzar.zafar@nu.edu.pk||237|mr-abuzar-zafar
+Ms. Abeer Gauher|Lecturer|abeer.gauhar@nu.edu.pk||142|ms-abeer-gauher
+Mr. Muhammad Ali Naseer Shah|Lecturer|ali.musavi.shah@nu.edu.pk||284|mr-muhammad-ali
+Mr. Sandesh Kumar|Lecturer|sandesh.kumar@nu.edu.pk||172|mr-sandesh-kumar
+Mr. Muhammad Nouman Rajput|Lecturer|nouman.rajput@nu.edu.pk||287|mr-muhammad-nouman-rajput
+Mr. Muhammad Usman|Lecturer|muhammadusman@nu.edu.pk|||mr-muhammad-usman
+Mr. Waseem Rauf|Lecturer|waseem.rauf@nu.edu.pk|||mr-waseem-rauf
+Mr. Saqib Shah|Instructor|saqib.shah@nu.edu.pk|||mr-saqib-shah
+Ms. Amna Aslam|Instructor|amna.aslam@nu.edu.pk|||ms-amna-aslam
+## Artificial Intelligence
+Dr. Muhammad Rafi, PhD|Professor and HOD|muhammad.rafi@nu.edu.pk||222|dr-muhammad-rafi-phd
+Dr. Muhammad Farrukh Shahid , PhD|Assistant Professor|mfarrukh.shahid@nu.edu.pk||163|dr-muhammad-farrukh-shahid-phd
+Dr. Kamran Ali, PhD|Assistant Professor|kamran.ali@nu.edu.pk||321|dr-kamran-ali
+Dr. Muhammad Yaseen Khan, PhD|Assistant Professor|muhammad.yaseen@nu.edu.pk|||dr-muhammad-yaseem-phd
+Syed Farooq Zaidi|Senior Lecturer|farooq.zaidi@nu.edu.pk||225|syed-farooq-zaidi
+Ms. Saeeda Kanwal|Lecturer|saeeda.kanwal@nu.edu.pkk||220|ms-saeeda-kanwal
+Ms. Sania Urooj|Lecturer|sania.urooj@nu.edu.pk||172|ms-sania-urooj
+Mr. Omer Qureshi|Lecturer|omer.qureshi@nu.edu.pk||172|mr-omer-qureshi
+Mr. Syed Bilal Ahsan|Lecturer|bilal.ahsan@nu.edu.pk|||mr-syed-bilal-ahsan
+Ms. Mehak Mazhar|Lecturer|mehak.mazhar@nu.edu.pk||293|ms-mehak-mazhar
+Mr. Sameer Faisal|Lecturer|sameer.faisal@nu.edu.pk||344|mr-sameer-faisal
+Mr. Talha Shahid|Lecturer|talha.shahid@nu.edu.pk||284|mr-talha-shahid
+Mr. Saif ur Rehman|Lecturer|saifurrehman@nu.edu.pk|||mr-saif-ur-rehman
+Ms. Mahrukh Khan|Lecturer|mahrukh.khan@nu.edu.pk|||ms-mahrukh-khan
+Mr. Muhammad Khalid Khan|Instructors|mkhalid.khan@nu.edu.pk||284|mr-muhammad-khalid-khan
+Ms. Alishba Subhani (ON LEAVE)|Instructor|alishba.subhani@nu.edu.pk||308|ms-alishba-subhani
+Ms. Ramsha Jatt|Instructor|ramsha.jat@nu.edu.pk|||ms-ramsha-jatt
+Mr. Jahanzaib|Instructor|jahanzaib@nu.edu.pk|||mr-jahanzaib
+Ms. Khadeeja Ashraf|Instructor|khadeeja.ahsraf@nu.edu.pk|||ms-khadeeja-ashraf
+Mr. Shahzaib Ansari|Instructor|shahzaib.ansari@nu.edu.pk|||mr-shahzaib-ansari
+## Software Engineering
+Dr. Anam Qureshi , PhD|Incharge & Assistant Professor|anam.qureshi@nu.edu.pk||141|dr-anam-qureshi
+Dr. Usman Ali, PhD|Assistant Professor|usman.ali@nu.edu.pk|||dr-usman-ali-phd
+Mr. Shoaib Rauf|Lecturer|shoaib.rauf@nu.edu.pk||258|mr-shoaib-rauf
+Ms. Sobia Iftikhar|Lecturer|sobia.iftikhar@nu.edu.pk||237|ms-sobia-iftikhar
+Dr. Imran Ali Bhatti (On Leave)|Assistant Professor|imran.ali@nu.edu.pk||130|dr-imran-ali-bhatti
+Mr. Muhammad Ali Shah Fatmi|Lecturer|ali.shah@nu.edu.pk||257|mr-ali-fatimi
+Ms. Syeda Rubab|Lecturer|syeda.rubab@nu.edu.pk||279|ms-syeda-rubab
+Mr. Minhal Raza|Lecturer|minhal.raza@nu.edu.pk||190|mr-minhal-raza
+Ms. Alina Arshad|Lecturer|alina.arshad@nu.edu.pk||172|ms-alina-arshad
+Ms Hira Tunio (On Leave)|Lecturer|hira.tunio@nu.edu.pk||131|ms-hira-tunio
+Ms. Fizza Mansoor (ON LEAVE)|Lecturer|fizza.mansoor@nu.edu.pk||153|ms-fizza-mansoor
+Ms. Maqsood Khatoon (On Leave)|Lecturer|maqsood.khatoon@nu.edu.pk|||ms-maqsood-khatoon
+Mr. Muhammad Nadeem|Instructor|muhammad.nadeem@nu.edu.pk||293|mr-muhammad-nadeem
+Ms. Simran Melwani|Lecturer|simran.melwani@nu.edu.pk|||ms-simran-melwani
+Ms. Muntaha Noor|Lecturer|muntaha.noor@nu.edu.pk|||ms-muntaha-noor
+Ms. Syeda Ravia Ejaz|Instructor|ravia.ijaz@nu.edu.pk||172|ms-syeda-ravia-ejaz
+Ms. Kinza Mushtaq|Instructor|kinza.mushtaq@nu.edu.pk|||ms-kinza-mushtaq
+Mr. Shayan Ali|Instructor|shayan.ali@nu.edu.pk|||mr-shayan-ali
+## Electrical Engineering
+Dr. Muhammad Junaid Rabbani , PhD|Assistant Professor & In-Charge|junaid.rabbani@nu.edu.pk||265|mr-muhammad-junaid-rabbani
+Dr. Burhan Khan, PhD|Professor|burhan.khan@nu.edu.pk||242|dr-burhan-khan-phd
+Dr. Syed Muhammad Atif Saleem|Associate Professor|atif.saleem@nu.edu.pk||272|dr-syed-muhammad-atif-saleem
+Dr. Haider Mehdi, PhD|Professor|haider.mehdi@nu.edu.pk||286|dr-haider-mehdi-phd
+Dr Ahsan Nadeem|Assistant Professor|ahsan.n@nu.edu.pk||169|dr-ahsan-nadeem
+Mr. Muhammad Ahsan|Assistant Professor|muhammad.ahsan@nu.edu.pk||292|mr-m-ahsan-khan-sunny
+Mr. Muhammad Haris Mohsin|Assistant Professor|haris.mohsin@nu.edu.pk||285|mr-muhammad-haris-mohsin
+Mr. Syed Asim Mahmood|Assistant Professor|asim.mehmood@nu.edu.pk||234|mr-syed-asim-mahmood
+Ms. Qurat ul Ain Sohail|Assistant Professor|quratulain@nu.edu.pk||274|ms-qurat-ul-ain-sohail
+Dr. Hina Gohar|Assistant Professor|hina.gohar@nu.edu.pk||121|dr-hina-gohar
+Mr. Aamir Ali|Lecturer|amir.ali@nu.edu.pk||211|mr-aamir-ali
+Mr. Aqib Noor|Lecturer|aqib.noor@nu.edu.pk||282|mr-aqib-noor
+Mr. Zakir Hussain|Lecturer|zakir.hussain@nu.edu.pk||259|mr-zakir-hussain
+Ms. Maham Ghauri|Lecturer|maham.ghouri@nu.edu.pk||289|ms-maham-ghauri
+Ms. Rukhsar Ali|Lecturer|rukhsar.ali@nu.du.pk||281|ms-rukhsar-ali
+Ms. Sadaf Ayesha|Lecturer|sadaf.ayesha@nu.edu.pk||121|ms-sadaf-ayesha
+Mr. Muhammad Daniyal|Lab Engineer|muhammad.daniyal@nu.edu.pk||263|mr-muhammad-daniyal
+Mr. Zohaib Ahmed|Lab Engineer|zohaib.ahmed@nu.edu.pk||263|mr-zohaib-ahmed
+Ms. Mariam Iqbal|Lab Engineer|mariam.iqbal@nu.edu.pk||166|ms-mariam-iqbal
+## Management Sciences
+Dr. Sarfaraz Ahmed Bhutto|Assistant Professor & HoD|sarfaraz.bhutto@nu.edu.pk||104|dr-sarfaraz-ahmed-bhutto
+Dr. Muhammad Saad, PhD (ON LEAVE)|Assistant Professor|saad.siddiqui@nu.edu.pk||124|dr-muhammad-saad-phd
+Dr. Nazia Nazeer, PhD|Associate Professor|nazia.nazeer@nu.edu.pk||271|dr-nazia-nazeer-phd
+Mr. Muhammad Ahsan|Assistant Professor|muhammadahsan@nu.edu.pk||314|mr-muhammad-ahsan-2
+Dr. Mohsin Ali|Assistant Professor|mohsan.ali@nu.edu.pk||337|dr-mohsin-ali
+Mr. Mushtaq Ahmed|Assistant Professor|mushtaq.ahmed@nu.edu.pk||384|mr-mushtaq-ahmed
+Dr. Anwar Mughees Alam|Assistant Professor|anwar.mughees@nu.edu.pk||334|dr-anwar-mughees-alam
+Ms. Asiya Zaheer|Lecturer|asiyazaheer@nu.edu.pk||124|ms-asiya-zaheer
+Mr. Micheal Hieman Simon|Lecturer|micheal.simon@nu.edu.pk||275|mr-micheal-hieman-simon
+Mr. Jahangir Tanveer|Lecturer|jahangir.tanveer@nu.edu.pk||271|mr-jahangir-tanveer
+Ms.Sabeen Yaqoob|Lecturer|sabeen.yaqoob@nu.edu.pk||278|ms-sabeen-yaqoob
+Ms. Aleena Fayyaz|Lecturer|aleena.fayyaz@nu.edu.pk||124|ms-aleena-fayyaz
+Ms. Zehra Mukhtiar|Lecturer|zehra.mukhtiar@nu.edu.pk||124|ms-zehra-mukhtiar
+Ms. Nighat jahan|Instructor|Nighat.jahan@nu.edu.pk||109|ms-nighat-jahan
+Ms Nighat Suleman|Instructor|nighat.suleman@nu.edu.pk||109|ms-nighat-suleman
+Sardar Ahmed Malik|Instructor|sardar.ahmed@nu.edu.pk||109|sardar-ahmed-malik
+## Sciences and Humanities
+Dr. Muhammad Shahzad Shaikh|Associate Professor & HoD|shahzad.shaikh@nu.edu.pk||248|dr-muhammad-shahzad-shaikh
+Dr. Syed Muhammad Fahad Riaz|Assistant Professor|fahad.riaz@nu.edu.pk||267|dr-syed-muhammad-fahad-riaz
+Dr. Khusro Mian|Associate Professor|khusro.mian@nu.edu.pk||300|dr-khusro-mian
+Dr. Nazish Kanwal (On Leave)|Assistant Professor|nazish.kanwal@nu.edu.pk||303|dr-nazish-kanwal
+Dr. Shahnawaz Muhammad Khan|Assistant Professor|-||305|dr-shahnawaz-muhammad-khan
+Mr. Muhammad Amjad|Assistant Professor|muhammad.amjad@nu.edu.pk||261|mr-muhammad-amjad
+Dr. Wajiha Raheeq|Assistant Professor|wajeeha.raheeq@nu.edu.pk||230|dr-wajiha-raheeq
+Ms. Alishba Tariq|Lecturer|alishba.tariq@nu.edu.pk||309|ms-alishba-tariq
+Ms. Aqsa Fayyaz|Lecturer|aqsa.fayyaz@nu.edu.pk||192|ms-aqsa-fayyaz
+Ms. Asma Masood|Lecturer|asma.masood@nu.edu.pk||247|ms-asma-masood
+Ms. Faiza Mumtaz|Lecturer|faiza.mumtaz@nu.edu.pk||299|ms-faiza-mumtaz
+Ms. Fareeha Sultan (On Leave)|Lecturer|fareeha.sultan@nu.edu.pk||299|ms-fareeha-sultan
+Mr. Farhan Ali Memon|Lecturer|farhan.ali@nu.edu.pk||310|mr-farhan-ali-memon
+Ms. Javeria Ali Wadho|Lecturer|javeria.ali@nu.edu.pk||127|ms-javeria-ali-wadho
+Ms. Khadija Shereen|Lecturer|khadija.shereen@nu.edu.pk||127|ms-khadija-shereen
+Ms. Madiha Rehman|Lecturer|madiha.rehman@nu.edu.pk||251|ms-madiha-rehman
+Mr. Maraj|Lecturer|mairaj@nu.edu.pk||307|mr-maraj
+Mr. Muhammad Hassan Saeed|Assistant Professor|hassan.saeed@nu.edu.pk||108|mr-muhammad-hassan-saeed
+Mr. Muhammad Shahid Ashraf|Lecturer|shahid.ashraf@nu.edu.pk|||mr-muhammad-shahid-ashraf
+Mr. Nadeem Khan|Lecturer|nadeem.arif@nu.edu.pk||246|mr-nadeem-khan
+Ms. Nazia Imam|Lecturer|nazia.imam@nu.edu.pk||298|ms-nazia-imam
+Ms. Sharmeen Ismail|Lecturer|sharmeen.ismail@nu.edu.pk||192|ms-sharmeen-ismail
+Ms. Syeda Atifa Batool|Lecturer|atifa.batool@nu.edu.pk||126|ms-syeda-atifa-batool
+Mr. Ishtiaq Ahmad|Lecturer|ishtiaq.ahmed@nu.edu.pk||112|mr-ishtiaq-ahmad
+Mr. Muhammad Hasham|Lecturer|muhammad.hasham@nu.edu.pk||112|mr-muhammad-hasham
+Ms. Javeriya Ahmed Hussain|Lecturer|javeriya.ahmed@nu.edu.pk||251|ms-javeriya-ahmed-hussain
+Mr. Muhammad Rahim|Lecturer|muhammad.rahim@nu.edu.pk||310|mr-muhammad-rahim
+Ms. Khushboo Farid Khan Ghouri|Lecturer|khushboo.farid@nu.edu.pk||306|ms-khushboo-farid-khan-ghouri
+Ms. Huma Hafeez|Lecturer|huma.hafeez@nu.edu.pk||243|ms-huma-hafeez
+Ms. Uzma Saleh|Lecturer|uzma.saleh@nu.edu.pk||254|ms-uzma-saleh
+Ms. Wajiha Akber Durrani|Lecturer|wajiha.akber@nu.edu.pk||253|ms-wajiha-akber-durrani-2
+Ms. Kauser Malik|Lecturer|kauser.malik@nu.edu.pk||339|ms-kauser-malik
+Ms. Faiza Iqbal|Lecturer|faiza.iqbal@nu.edu.pk||254|ms-faiza-iqbal
+Ms. Maimoona Moin|Lecturer|maimoona.moin@nu.edu.pk||235|ms-maimoona-moin
+Ms. Sana Naz|Lecturer|sana.naz@nu.edu.pk||299|ms-sana-naz
+Ms. Tahira Abdul Hakeem|Lecturer|tahira@nu.edu.pk||235|ms-tahira-abdul-hakeem
+Mr. Immad Uddin Ahmed|Lecturer|immad.ahmed@nu.edu.pk||251|mr-immad-uddin-ahmed
+Ms. Quratulain Anwar|Lecturer|quratulain.anwar@nu.edu.pk||112|ms-quratulain-anwar
+Mr. Syed Ashad Ali|Lecturer|ashad.ali@nu.edu.pk||251|mr-syed-ashad-ali
+Mr. Abdullah Siddiqui|Lecturer|abdullah.siddiqui@nu.edu.pk||251|mr-abdullah-siddiqui
+Mr. Muhammad Adeel|Lecturer|adeel@nu.edu.pk||310|mr-muhammad-adeel
+Mr. Muhammad Miqdad Khan|Lecturer|miqdad.khan@nu.edu.pk||310|mr-muhammad-miqdad-khan

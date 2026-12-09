@@ -47,8 +47,8 @@ const TOOLS = [
   },
   {
     label: "Past papers",
-    title: "500+ FAST sessionals, mids and finals",
-    text: "From the student-run FAST Islamabad archive, sorted onto each course page, many with solutions.",
+    title: "2,300+ FAST sessionals, mids, finals and quizzes",
+    text: "Gathered from 22 student archives across Islamabad, Karachi, Lahore and Chiniot-Faisalabad, sorted onto each course page, many with solutions.",
     href: "/past-papers",
   },
   {

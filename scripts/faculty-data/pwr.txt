@@ -1,0 +1,67 @@
+# Peshawar. Source: https://pwr.nu.edu.pk/ cs-, ee-, ce-, sh-faculty pages (read 2026-12-10)
+# name|designation|email|phd supervisor|extension|profile id
+## Computer Science
+Dr. Qasim Jan|Associate Professor & HoD|qasim.jan@nu.edu.pk|1|107|6821
+Dr. Omar Usman Khan|Professor|omar.khan@nu.edu.pk|1|116|9237
+Dr. Muhammad Tahir|Professor (On Leave)|m.tahir@nu.edu.pk|1|117|7279
+Dr. Nouman Azam|Professor|nouman.azam@nu.edu.pk|1|134|9482
+Dr. Bilal Jan|Professor|bilal.jan@nu.edu.pk|1|122|7365
+Dr. Hafeez Anwar|Professor|hafeez.anwar@nu.edu.pk||131|6833
+Dr. Hafeez Ur Rehman|Associate Professor (On Leave)|hafeez.urrehman@nu.edu.pk|1||9315
+Shoaib Muhammad Khan|Assistant Professor|shoaib.khan@nu.edu.pk||144|3692
+Fazl-e-Basit|Assistant Professor|fazl.basit@nu.edu.pk||110|3704
+Dr. Muhammad Taimoor Khan|Assistant Professor (On Leave)|taimoor.khan@nu.edu.pk|1||9348
+Dr. Bilal Khan|Assistant Professor|khan.bilal@nu.edu.pk|1|130|5436
+Dr. Muhammad Amin|Assistant Professor|muhammad.amin@nu.edu.pk|1|127|4564
+Dr. Ali Sayyed|Assistant Professor|ali.sayyed@nu.edu.pk|1|161|6670
+Dr. Najmul Hassan|Assistant Professor|najmul.hassan@nu.edu.pk|||7054
+Dr. Usman Ali Shah|Assistant Professor|usman.shah@nu.edu.pk||137|7233
+Dr. Usman Wajid|Assistant Professor|usman.wajid@nu.edu.pk||158|6525
+Dr. Waqas Ali|Assistant Professor|waqas.ali@nu.edu.pk||126|7513
+Sara Rehmat|Lecturer|sara.rehmat@nu.edu.pk||147|5913
+Usama Musharaf|Lecturer|usama.musharaf@nu.edu.pk||170|6071
+Sanaa Jeehan|Lecturer|sanaa.jeehan@nu.edu.pk||147|6524
+Shahzeb Khan|Lecturer|shahzeb.khan@nu.edu.pk||144|6523
+Samin Ahmed|Lecturer|samin.ahmed@nu.edu.pk|||5070
+Muhammad Zulqarnain|Lecturer||||7055
+Khizar Mukhtiar|Lecturer|khizar.mukhtiar@nu.edu.pk||170|7470
+Sameed Ur Rehman|Lecturer|sameed.rehman@nu.edu.pk||170|7504
+Khushal Das|Lab Instructor|p229341@pwr.nu.edu.pk|||100028
+Muhammad Saad Khan|Instructor|saad.khan@nu.edu.pk||138|6840
+Iqra Rehman|Instructor|iqra.rehman@nu.edu.pk||140|6841
+Saad Ahmad|Instructor|saad.ahmad@nu.edu.pk||139|6967
+Hamza Raziq Khan|Instructor||||7052
+Muhammad Mehdi|Instructor|muhammad.mehdi@nu.edu.pk||157|7207
+Syed Muhammad Behram Shah|Instructor|muhammad.behram@nu.edu.pk||128|7203
+Yasir Qayyum|Instructor||||7428
+Hammad Ali Shah|Instructor|||139|7512
+Muhammad Aais Rabbani|Instructor|aais.rabbani@nu.edu.pk||139|7619
+Hamad Ahmad|Instructor||||7724
+Hassan Sardar|Instructor||||7739
+## Electrical Engineering
+Dr. Muhammad Usman Abbasi|Assistant Professor & HoD|usman.abbasi@nu.edu.pk||102|4457
+Muhammad Asif Khan|Assistant Professor|m.asif@nu.edu.pk||146|3953
+Muneeb Suhail|Lab Engineer|muneeb.sohail@nu.edu.pk||133|4471
+## Civil Engineering
+Dr. Suleman Mir|Associate Professor & HoD|suleman.mir@nu.edu.pk||136|4815
+Dr. Muhammad Maqsood Khan|Assistant Professor|maqsood.khan@nu.edu.pk||132|4800
+Dr. Kashif Javed|Assistant Professor|kashif.javed@nu.edu.pk||125|9178
+Muhammad Usman Malik|Lecturer|usman.malik@nu.edu.pk|||6903
+Arshi Parvaiz|Lecturer (On Leave)|arshi.parvaiz@nu.edu.pk||140|7204
+Anum Rashad|Lab Engineer (On Leave)|anum.rashad@nu.edu.pk||150|9362
+Muhammad Qasim|Lab Engineer||||6904
+## Sciences and Humanities
+Dr. Askar Ali|Assistant Professor & HoD|askar.ali@nu.edu.pk||163|5698
+Dr. Ihsan Ullah|Assistant Professor (On Leave)|ihsan.ullah@nu.edu.pk|||4377
+Dr. Hafeez-ur Rehman|Assistant Professor|hafeezur.rehman@nu.edu.pk||164|6660
+Rabia Zia|Lecturer|rabia.zia@nu.edu.pk|||6910
+Maryam Ali Khan|Lecturer|maryam.khan@nu.edu.pk|||6938
+Hafsa|Lecturer||||6936
+Syed Muhammad Ammar|Lecturer|syed.ammar@nu.edu.pk|||7053
+Ansar Rehman|Lecturer|ansar.rehman@nu.edu.pk||162|7205
+Muhammad Israr|Lecturer|||145|7673
+Dr. Sami Ullah|Assistant Professor Mgt. Sciences|sami.ullah@nu.edu.pk|||6937
+Dr. Abdul Basit Khan|Assistant Professor, English|abdulbasit.khan@nu.edu.pk||110|6460
+Hajra Iqbal|Lecturer (English)|hajra.iqbal@nu.edu.pk||150|7287
+Shahzad Hassan|Lecturer (English)|shahzad.hassan@nu.edu.pk|||6966
+Mubasher Basharat Ellahi|Lecturer, Pakistan Studies|mubasher.basharat @nu.edu.pk||146|7206

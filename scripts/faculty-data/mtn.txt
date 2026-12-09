@@ -1,0 +1,26 @@
+# Multan. Source: https://mtn.nu.edu.pk/departments/computer-science (read 2026-12-10)
+# The Multan site does not list individual emails; the campus address is info.mtn@nu.edu.pk.
+# name|designation|email|phd supervisor|extension|profile path
+## Computing
+Dr. Muhammad Usman Joyia|Head, Department of Computer Science||||/people/cs-hod
+Dr. Shahzad Sarfraz|Professor & Campus Director||||/people/fac-cs-1787649060928
+Dr. Ali Haider|Assistant Professor||||/people/fac-cs-1786632392263
+Dr. Hassan Raza|Assistant Professor||||/people/fac-cs-1786632397488
+Dr. Irfan Ishaq|Assistant Professor||||/people/cs-fac-1792770457209
+Dr. Uferah Shafi|Assistant Professor||||/people/fac-cs-1786632399810
+Mr. Ahmad Ali Tabassam|Lecturer||||/people/fac-cs-1786632402619
+Ms. Amna Tariq|Lecturer||||/people/fac-cs-1787596568004
+Ms. Farwa Ahmad|Lecturer||||/people/fac-cs-1786632409315
+Ms. Kashaf Shakoor|Lecturer||||/people/fac-cs-1786632412337
+Muhammad Ahmer Zaman|Lecturer||||/people/fac-cs-1786632415017
+Mr. Muhammad Haseeeb Nasir|Lecturer||||/people/fac-cs-1786632418082
+Mr. Usama Ahmed|Lecturer||||/people/fac-cs-1787305272955
+Mr. Uzair Ahmad|Instructor||||/people/fac-cs-1786632405834
+Ms. Fozia Solat|Lab Engineer||||/people/fac-1787403678564
+## Allied Faculty
+Mr. Muhammad Nouman Iftikhar|Assistant Professor||||/people/allied-cs-1786631673872
+Muhammad Shoaib|Lecturer||||/people/allied-cs-1786631703149
+Ms. Saba Maqbool|Lecturer||||/people/allied-cs-1786631720116
+Ms. Mary Christina|Lecturer||||/people/allied-cs-1786631690211
+Mr. Muhammad Abdullah|Lecturer||||/people/allied-cs-1787596766368
+Ms. Amna Manzoor|Lecturer||||/people/allied-cs-1790846970198

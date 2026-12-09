@@ -49,7 +49,8 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       href: "/tasks",
       label: dueSoon > 0 ? `My work (${dueSoon} due)` : "My work",
     },
-    { href: "/teams", label: "Teams" },
+    { href: "/faculty", label: "Faculty" },
+    { href: "/admissions", label: "Apply" },
   ];
   const accountLinks = [
     ...(session?.profile.role === "admin" ? [{ href: "/admin", label: "Review queue" }] : []),
@@ -116,7 +117,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/upload" className="btn h-9 px-3 py-0 text-sm">
                 Upload
               </Link>
-              <MobileMenu items={[...links, ...accountLinks]} signedIn={Boolean(session)} />
+              <MobileMenu items={[...links, { href: "/teams", label: "Teams" }, ...accountLinks]} signedIn={Boolean(session)} />
             </div>
           </div>
         </header>
@@ -157,6 +158,12 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
               </Link>
               <Link href="/teams" className="text-ink-soft hover:text-ink hover:underline">
                 Team finder
+              </Link>
+              <Link href="/faculty" className="text-ink-soft hover:text-ink hover:underline">
+                Faculty directory
+              </Link>
+              <Link href="/admissions" className="text-ink-soft hover:text-ink hover:underline">
+                How to get into FAST
               </Link>
             </nav>
             <nav aria-label="Project" className="grid content-start gap-2">

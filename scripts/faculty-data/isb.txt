@@ -1,0 +1,254 @@
+# Islamabad. Source: https://isb.nu.edu.pk/NEW/Academics/Faculty-*.php (read 2026-12-10)
+# name|designation|email|phd supervisor|extension|profile id
+## Artificial Intelligence and Data Science
+Dr. Ahmad Din|HoD (Artificial Intelligence & Data Science) & Professor|ahmad.din@nu.edu.pk|1|3500|6478
+Dr. Waseem Shahzad|Director & Professor|waseem.shahzad@nu.edu.pk|1|1000|4553
+Dr. Hasan Mujtaba|Professor & HoS (Computing)|hasan.mujtaba@nu.edu.pk|1|3100|4551
+Dr. Mirza Omer Beg|Professor|omer.beg@nu.edu.pk|1|3503|9214
+Dr. Muhammad Asif Naeem|Professor|asif.naeem@nu.edu.pk|1|3502|5884
+Dr. M. Ishtiaq|Associate Professor|m.ishtiaq@nu.edu.pk|1|3504|6405
+Dr. Muhammad Mateen Yaqoob|Associate Professor|mateen.yaqoob@isb.nu.edu.pk||3508|7022
+Dr. Adil Majeed|Assistant Professor|adil.majeed@nu.edu.pk||3513|6438
+Dr. Qurat Ul Ain|Assistant Professor|quratul.ain@isb.nu.edu.pk|||7311
+Dr. Noshina Tariq|Assistant Professor|noshina.tariq@isb.nu.edu.pk|1|3506|7041
+Dr. Usama Imtiaz|Assistant Professor|usama.imtiaz@isb.nu.edu.pk||3522|7006
+Dr. Muhammad Nouman Noor|Assistant Professor|nouman.noor@isb.nu.edu.pk|1|3505|6990
+Dr. Zohair Ahmed|Assistant Professor|zohair.ahmed@isb.nu.edu.pk||3539|7364
+Mr. Shoaib Saleem Khattak|Lecturer|shoaib.saleem@nu.edu.pk||3510|9242
+Ms. Maryam Sana|Lecturer|maryam.sana@isb.nu.edu.pk|||7300
+Ms. Laraib Afzaal|Lecturer|laraib.afzaal@nu.edu.pk||3525|6263
+Ms. Umarah Qaseem|Lecturer|umarah.qaseem@isb.nu.edu.pk||3523|7009
+Mr. Muhammad Sohail Abbas|Lecturer|sohail.abbas@isb.nu.edu.pk||3521|6697
+Mr. Ubaid Ur Rehman|Lecturer|ubaid.rehman@isn.nu.edu.pk||3542|7267
+Ms. Mehreen Javaid|Lecturer|mehreen.javaid@nu.edu.pk||3511|6248
+Ms. Kanza Hamid|Lecturer|kanza.hamid@isb.nu.edu.pk||3520|6869
+Ms. Mahnoor Tariq|Lecturer|mahnoor.tariq@isb.nu.edu.pk||3516|6696
+Ms. Mariam bint Imran|Lecturer|mariam.imran@isb.nu.edu.pk|||7145
+Ms. Kainat Iqbal|Lecturer|kainat.Iqbal@isb.nu.edu.pk||3517|5695
+Ms. Zonera Anjum|Lecturer|zonera.anjum@isb.nu.edu.pk|||6801
+Ms. Khadija Mahmood|Lecturer|khadija.mahmood@nu.edu.pk||307|6534
+Ms. Azka Atiq|Lecturer|azka.atiq@isb.nu.edu.pk||3526|7092
+Mr. Shahbaz Hassan|Lecturer|shahbaz.hassan@isb.nu.edu.pk||3518|6707
+Mr. Muhammad Atif Saeed|Lecturer|atif.saeed@isb.nu.edu.pk|||7363
+Ms. Saira Qamar|Lecturer|saira.qamar@nu.edu.pk||3514|6451
+Mr. Mohsin Khan|Lecturer|mohsin.khan@isb.nu.edu.pk||3524|7029
+Mr. Ahmad Raza|Lecturer|ahmad.raza@isb.nu.edu.pk||3515|6701
+Ms. Sidra Fayyaz|Instructor|sidra.fayyaz@isb.nu.edu.pk|||6988
+Ms. Maryam Hussain|Instructor|maryam.hussain@isb.nu.edu.pk||3528|6694
+Ms. Umaima Aman|Instructor|umaima.aman@isb.nu.edu.pk|||7505
+Mr. Ali Hamza|Instructor|ali.hamza@isb.nu.edu.pk||3536|6974
+Ms. Mubrra Asma|Instructor|mubrra.asma@isb.nu.edu.pk||3531|6693
+Ms. Nayyera Wasim|Instructor|nayyera.wasim@isb.nu.edu.pk|||7301
+Ms. Nabeelah Maryam|Instructor|nabeelah.maryam@isb.nu.edu.pk||3534|6972
+Mr. Soban Athar|Instructor|soban.athar@isb.nu.edu.pk||3533|7735
+Mr. Abdul Hammad Rasheed|Instructor|hammad.rasheed@isb.nu.edu.pk||3527|6654
+Mr. Abdul Wahab Khan|Instructor|abdul.wahab@isb.nu.edu.pk|||7125
+Ms. Palwasha Zahid|Instructor|palwasha.zahid@isb.nu.edu.pk||3533|6708
+Ms. Hafsa|Instructor|hafsa@isb.nu.edu.pk||3533|7728
+Mr. Talha Tariq|Instructor|talha.tariq@isb.nu.edu.pk||3537|7004
+Mr. Muhammad Ammar Masood|Instructor|ammar.masood@isb.nu.edu.pk||3529|6695
+Ms. Rabab Fatima Alvi|Instructor|rabab.fatima@isb.nu.edu.pk||3533|7727
+## Computer Science
+Dr. Muhammad Arshad Islam|HoD (Computer Science) & Professor|arshad.islam@nu.edu.pk|1|3200|5724
+Dr. Hammad Majeed|Professor|hammad.majeed@nu.edu.pk|1|672|4400
+Dr. Kashif Munir|Professor|kashif.munir@nu.edu.pk|1|1100|3629
+Dr. Zia Ul Qayyum|Professor|zia.qayyum@nu.edu.pk||1100|7611
+Dr. Ahmad Raza Shahid|Professor|ahmadraza.shahid@nu.edu.pk|1|634|6259
+Dr. Labiba Fahad|Professor|labiba.fahad@nu.edu.pk||637|5249
+Dr. Akhtar Jamil|Associate Professor|akhtar.jamil@nu.edu.pk|1|3218|6139
+Dr. Ejaz Ahmed|Associate Professor|ejaz.ahmed@nu.edu.pk|1|647|4894
+Dr. Amna Basharat|Associate Professor|amna.basharat@nu.edu.pk||638|4129
+Dr. Afia Zafar|Assistant Professor|afia.zafar@isb.nu.edu.pk|||7245
+Ms. Amna Irum|Assistant Professor|amna.irum@nuedu.pk||632|5250
+Dr. Hina Ayaz|Assistant Professor|hina.ayaz@isb.nu.edu.pk||642|7013
+Ms. Noor Ul Ain|Assistant Professor|noorul.ain@nu.edu.pk||656|4549
+Dr. Javaria Imtiaz|Assistant Professor|javaria.imtiaz@nu.edu.pk|||9387
+Dr. Basharat Hussain|Assistant Professor|basharat.hussain@isb.nu.edu.pk||6823|6823
+Dr. Mehreen Alam|Assistant Professor|mehreen.alam@nu.edu.pk|1||3949
+Dr. Nabila Ahmad|Assistant Professor|nabila.ahmad@isb.nu.edu.pk|||7523
+Dr. Ali Zeeshan Ijaz|Assistant Professor|ali.zeeshan@isb.nu.edu.pk||505|6735
+Dr. Suleman Khan|Assistant Professor|suleman.khan@isb.nu.edu.pk|||7451
+Dr. Muhammad Faisal Cheema|Assistant Professor|faisal.cheema@nu.edu.pk||515|5829
+Dr. Tajwar Mehmood|Assistant Professor|tajwar.mehmood@nu.edu.pk|||6610
+Dr. Muhammad Rizwan|Assistant Professor|muhammad.rizwan@isb.nu.edu.pk|1|3253|7325
+Mr. Muhammad Almas Khan|Lecturer|muhammad.almas@nu.edu.pk||3230|6528
+Mr. Owais Idrees|Lecturer|owais.idrees@nu.edu.pk||3228|6067
+Mr. Aqib Rehman|Lecturer|aqib.rehman@isb.nu.edu.pk|||6725
+Ms. Bushra Fatima Tariq|Lecturer|bushra.fatima@nu.edu.pk||307|6388
+Mr. Shehreyar Rashid|Lecturer|shehreyar.rashid@nu.edu.pk||655|9489
+Mr. Syed M.Saad Salman|Lecturer|saad.salman@nu.edu.pk||516|5692
+Mr. Muhammad Aadi Ur Rehman|Lecturer|aadil.rehman@isb.nu.edu.pk||3235|6698
+Ms. Marium Hida|Lecturer|marium.hida@nu.edu.pk||3225|6296
+Mr. Fahad Shafique Mirza|Lecturer|fahad.shafique@isb.nu.edu.pk|||7138
+Mr. Shams Farooq|Lecturer|shams.farooq@nu.edu.pk||653|5687
+Mr. Muhammad Farrukh Bashir|Lecturer|farrukh.bashir@isb.nu.edu.pk||338|6688
+Ms. Maryam Shahbaz|Lecturer|maryam.shahbaz@nu.edu.pk||3233|6260
+Mr. Muhammad Aamir Gulzar|Lecturer|aamir.gulzar@nu.edu.pk||341|6866
+Mr. Majid Hussain|Lecturer|majid.hussain@nu.edu.pk||3229|5465
+Ms. Nirmal Tariq|Lecturer|nirmal.tariq@nu.edu.pk||526|6613
+Ms. Hira Mastoor|Lecturer|hira.mastoor@nu.edu.pk||603|6252
+Ms. Rabail Zahid|Lecturer|rabail.zahid@isb.nu.edu.pk|||6842
+Ms. Munazza Nida|Lecturer|munazza.nida@isb.nu.edu.pk|||7266
+Ms. Bushra Kanwal|Lecturer|bushra.kanwal@isb.nu.edu.pk|||7484
+Ms. Bushra Mehmood|Lecturer|bushra.mehmood@isb.nu.edu.pk|||7452
+Ms. Laiba Noor|Instructor|laiba.noor@isb.nu.edu.pk|||7075
+Mr. Usama Bin Imran|Instructor|usama.imran@isb.nu.edu.pk||307|6651
+Mr. Muhammad Faheem Muhammadi|Instructor|muhammad.faheem@isb.nu.edu.pk|||7455
+Mr. Hamza Mahmood Sheikh|Instructor|hamza.mahmood@isb.nu.edu.pk|||6993
+Ms. Gul E Zahra|Instructor|gul.zahra@isb.nu.edu.pk|||7664
+Mr. Abdullah Bin Zahid|Instructor|abdullahbin.zahid@isb.nu.edu.pk|||7269
+Ms. Asma Tufail|Instructor|asma.tufail@isb.nu.edu.pk|||6849
+Ms. Mavra Mehak Gill|Instructor|mavra.mehak@isb.nu.edu.pk|||7642
+Mr. Muhammad Ismail|Instructor|muhammad.ismail@isb.nu.edu.pk|||7126
+Ms. Zill-E-Huma|Instructor|zille.huma@nu.edu.pk||666|6848
+Ms. Haqeeq Ruman|Instructor|haqeeq.ruman@isb.nu.edu.pk|||7641
+Mr. Muhammad Talha Sharif|Instructor|talha.sharif@isb.nu.edu.pk|||7083
+Ms. Hajira Uzair|Instructor|hajira.uzair@isb.nu.edu.pk||657|6795
+Ms. Seerat Afreen Saif|Instructor|seerat.afreen@isb.nu.edu.pk|||7480
+Mr. Furqan Nasir|Lecturer|furqan.nasir@isb.nu.edu.pk|||7310
+Mr. Imran Khan|Instructor|imran.khan@isb.nu.edu.pk|||7268
+Ms. Syeda Mahnoor Javed|Instructor|mahnoor.javed@isb.nu.edu.pk||643|6675
+Mr. Muhammad Umair Khalid|Instructor|umair.khalid@isb.nu.edu.pk|||7298
+Mr. Ali Umer|Instructor|ali.umer@isb.nu.edu.pk|||7297
+## Software Engineering
+Dr. Atif Aftab Ahmed Jilani|HoD (Software Engineering) & Associate Professor|atif.jilani@nu.edu.pk|1|3400|4401
+## Cyber Security
+Dr. Qaisar Shafi|Incharge, Department of Cyber Security & Assistant Professor|qaisar.shafi@nu.edu.pk|1|3300|6297
+Dr. Muhammad Asim|Professor|muhammad.asim@nu.edu.pk|1|3322|5099
+Dr. Subhan Ullah|Associate Professor|subhan.ullah@nu.edu.pk|1|3323|5830
+Dr. Zafar Iqbal Abbasi|Associate Professor|zafar.iqbal@isb.nu.edu.pk|1|3303|7023
+Dr. Sana Aurangzeb|Assistant Professor|sana.aurangzeb@nu.edu.pk|1|3305|6776
+Dr. Hina Binte Haq|Assistant Professor|hina.haq@nu.edu.pk||512|6109
+Mr. Jawad Hassan Nisar|Assistant Professor|jawad.hassan@nu.edu.pk||3307|4381
+Ms. Amina Siddique|Lecturer|amina.siddique@nu.edu.pk||342|6143
+Ms. Farheen Tabassum|Lecturer|farheen.tabassum@isb.nu.edu.pk|||6706
+Mr. Mehmood ul Hassan|Lecturer|mehmood.hassan@nu.edu.pk||3309|6529
+Ms. Sadia Saad|Lecturer|sadia.saad@nu.edu.pk||307|6387
+Mr. Arslan Aslam|Lecturer|arslan.aslam@nu.edu.pk||3312|6243
+Ms. Aneeqa Khalil|Lecturer|aneeqa.khalil@isb.nu.edu.pk|||6850
+Mr. Ahsan Shakeel Malik|Instructor|ahsan.shakeel@isb.nu.edu.pk|||7079
+Mr. Muhammad Suleman Saboor|Instructor|suleman.saboor@isb.nu.edu.pk|||6851
+Ms. Safoora Qurban|Lecturer|safoora.qurban@isb.nu.edu.pk|||7299
+Ms. Naveen Khan|Lecturer|naveen.khan@isb.nu.edu.pk|||7272
+Ms. Syeda Rubab Zainab|Instructor|rubab.zainab@isb.nu.edu.pk|||7302
+## Computer Engineering
+Dr. Muhammad Tariq|Professor, HoS (FSE) & HoD (Computer Engineering)|tariq.khan@nu.edu.pk|1|4000|4848
+Dr. M. Ibrar Khan|Assistant Professor|ibrar.khan@nu.edu.pk||185|3990
+Dr. Shahid Qureshi|Assistant Professor|shahid.qureshi@nu.edu.pk||185|3730
+Dr. Nasir Ali Shah|Assistant Professor|nasirali.shah@isb.nu.edu.pk||185|7525
+Mr. Shehzad Ahmad|Assistant Professor|shehzad.ahmad@nu.edu.pk||361|3844
+Mr. Muhammad Hammad|Lecturer|muhammad.hammad@isb.nu.edu.pk|||7003
+Ms. Sana Saleh|Lecturer|sana.saleh@nu.edu.pk||105|5055
+Mr. Fasih Ahmad Janjua|Lab Engineer|fasih.ahmad@isb.nu.edu.pk||529|6899
+Ms. Tooba|Lab Engineer|||529|7088
+Ms. Maryam Zafar|Lab Engineer|maryam.zafar@isb.nu.edu.pk||529|6911
+## Electrical Engineering
+Dr. Niaz Ahmed|Associate Professor & HoD (Electrical Engineering)|niaz.ahmed@nu.edu.pk|1|4111|6390
+Dr. Mukhtar Ullah|Professor & Dean Engineering|mukhtar.ullah@nu.edu.pk|1|104|5522
+Dr. Rashad Ramzan|Professor|rashad.ramzan@nu.edu.pk|1|386|5619
+Dr. Hassan Saif|Assistant Professor|hassan.saif@nu.edu.pk|||5953
+Dr. Shahzad Saleem|Assistant Professor|shahzad.saleem@nu.edu.pk|1|4106|4738
+Dr. Aamer Hafeez|Assistant Professor|aamer.hafeez@nu.edu.pk||108|4283
+Dr. Muhammad Saeed|Assistant Professor|muhammad.saeed@nu.edu.pk||365|4141
+Dr. Irum Saba|Assistant Professor|irum.saba@nu.edu.pk|1|253|7124
+Dr. Farhan Khalid|Assistant Professor|farhan.khalid@nu.edu.pk|1|188|3625
+Mr. Aamer Munir|Assistant Professor (MS)|aamer.munir@nu.edu.pk||189|3441
+Mr. Fakhar Abbas|Lecturer|fakhar.abbas@nu.edu.pk||261|4669
+Ms. Maria Nasir|Lecturer|maria.nasir@nu.edu.pk||123|9389
+Ms. Nimra Fatima|Lecturer|nimra.fatima@nu.edu.pk||123|6376
+Dr. Muhammad Awais|Assistant Professor|m.awais@nu.edu.pk|1|4104|6389
+Mr. Hazrat Ali|Lab Engineer|Hazrat.Ali@isb.nu.edu.pk||4121|7132
+Mr. Abu Bakar|Lab Engineer|abu.bakar@isb.nu.edu.pk||4121|6922
+Mr. Muhammad Abd Ur Rehman|Lab Engineer|abdur.rehman@isb.nu.edu.pk||123|6921
+Mr. Burhan Naeem|Lab Engineer|burhan.naeem@isb.nu.edu.pk||4121|7359
+Ms. Deema Zargoon Talib|Lab Engineer|deema.zargoon@isb.nu.edu.pk|||7262
+## Management Sciences
+Dr. Aneka Fahima Sufi|HoD (Management Sciences) & Assistant Professor|aneka.fahima@isb.nu.edu.pk||4100|6923
+Dr. Sadia Nadeem|Professor, Dean (MS) & HoS (MS)|sadia.nadeem@nu.edu.pk|1|182|3813
+Dr. Muhammad Abbas|Professor|muhammad.abbas@nu.edu.pk|1|5114|9488
+Dr. Peter A. Murray|Professor|peter.a.murray@isb.nu.edu.pk|||9991
+Dr. Haider Ali|Associate Professor|haider.ali@nu.edu.pk|1|218|5615
+Mr. Muhammad Adeel Anwer|Associate Professor|adeel.anwer@isb.nu.edu.pk|||6946
+Dr. Danial Hasan|Assistant Professor|danial.hassan@nu.edu.pk||137|5247
+Dr. Muhammad Nadeem Sarwar|Assistant Professor|nadeem.sarwar@isb.nu.edu.pk|||7000
+Dr. Sarah Khan|Assistant Professor|sara.khan@nu.edu.pk||5116|4398
+Dr. Sajjad Hussain|Assistant Professor|sajjad.hussain@isb.nu.edu.pk||5115|6777
+Dr. Hamnah Rahat|Assistant Professor|hamnah.rahat@isb.nu.edu.pk|||6653
+Dr. Mansoor Mushtaq|Assistant Professor|mansoor.mushtaq@nu.edu.pk||5125|9381
+Dr. Abdul Wahab|Assistant Professor|abdulwahab@nu.edu.pk|1|305|5331
+Dr. Qurrat ul ain|Assistant Professor|qurrat.ain@isb.nu.edu.pk||202|7070
+Mr. Usman Zafar Chaudhry|Assistant Professor|usman.chaudhry@nu.edu.pk|||9151
+Mr. Aftab Bhatti|Assistant Professor|aftab.bhatti@nu.edu.pk||5110|5197
+Mr. Hammad Majeed|Assistant Professor (MS)|h.majeed@nu.edu.pk||267|9337
+Mr. Abdul Wahab Tahir|Lecturer|abdulwahab.tahir@isb.nu.edu.pk||302|7090
+Mr. Syed Muhammad Kashif Raza|Lecturer|kashif.raza@isb.nu.edu.pk||322|6775
+Ms. Asma Masood Malik|Lecturer|asma.masood@isb.nu.edu.pk||5122|6917
+Mr. Mehmood Ur Rehman|Lecturer|mehmood.rehman@nu.edu.pk|||5841
+Ms. Sumaira Ghafoor|Lecturer|Sumaira.Ghafoor@isb.nu.edu.pk||355|6915
+Ms. Ayesha Yaqoob|Lecturer|ayesha.yaqoob@nu.edu.pk||175|5792
+Mr. Muhammad Qaiser Shafi|Lecturer|qaiser.shafi@isb.nu.edu.pk||5113|6824
+Ms. Sidra Abbas|Lecturer|sidra.abbas@nu.edu.pk||337|5093
+Ms. Aamina Mukhtar Sheikh|Lecturer|aamina.sheikh@isb.nu.edu.pk||175|6805
+Mr. Abdul Mannan|Instructor|abdul.mannan@isb.nu.edu.pk||319|6989
+Mr. Ali Hassan|Instructor|ali.hassan@isb.nu.edu.pk|||6987
+Mr. Hafiz Muhammad Awais Riaz|Instructor|awais.riaz@isb.nu.edu.pk|||7129
+Mr. Mueed Ahmad|Instructor|mueed.ahmad@isb.nu.edu.pk||5137|6986
+Mr. Imad Ahmad|Instructor|muhammad.imad@isb.nu.edu.pk||319|7128
+Mr. Adnan Feroz Rana|Instructor|adnan.feroz@isb.nu.edu.pk|||6994
+Ms. Samiya Hameed|Lecturer|samiya.hameed@isb.nu.edu.pk||341|7277
+Mr. Muhammad Arfeen Gohar|Lecturer|arfeen.gohar@isb.nu.edu.pk|||7249
+Ms. Areeba Adnan|Instructor|areeba.adnan@isb.nu.edu.pk|||7278
+## Accounting and Finance
+Dr. Rehan Aftab|In-Charge (Accounting and Finance) & Assistant Professor|rehan.aftab@nu.edu.pk|1|4100|5334
+Dr. Muhammad Akhtar|Associate Professor|muhammad.akhtar@nu.edu.pk|1|205|5332
+Dr. Muhammad Hanif Akhtar|Professor|Hanif.Akhtar@isb.nu.edu.pk|1|5126|6939
+Dr. Falak Khan|Assistant Professor|falak.khan@nu.edu.pk|1|182|9133
+Dr. Usama Arshad|Assistant Professor|usama.arshad@isb.nu.edu.pk|||7078
+Dr. Rameeza Andleeb|Assistant Professor|rameeza.andleeb@isb.nu.edu.pk|1|355|6977
+Dr. Muhammad Bilal Saeed|Assistant Professor|bilalsaeed@nu.edu.pk|1|146|5333
+Dr. Imad Rahim|Assistant Professor|imad.rahim@isb.nu.edu.pk||5106|7510
+Dr. Sajjad Hanif|Assistant Professor|sajjad.hanif@nu.edu.pk||604|5318
+Dr. Riffat Shaheen|Assistant Professor|riffat.shaheen@isb.nu.edu.pk|||7491
+Ms. Amna Farooqui Arsalan|Assistant Professor (MS)|amna.farooqui@nu.edu.pk||355|5441
+Ms. Aleena Nadeem|Lecturer|aleena.nadeem@isb.nu.edu.pk||5139|7276
+Mr. Irfan Ahmed|Lecturer|irfan.ahmed@isb.nu.edu.pk||5113|7509
+Mr. Syed Jawad Ali Kazmi|Lecturer|jawadali.kazmi@isb.nu.edu.pk||5140|7508
+Ms. Maryam Ayyaz|Lecturer|maryam.ayyaz@isb.nu.edu.pk||5139|7482
+Ms. Sarah Abdul Hameed|Lecturer|sarah.hameed@isb.nu.edu.pk||5139|7457
+Ms. Syeda Hoor ul ain Ali|Instructor|syeda.hoor@isb.nu.edu.pk||206|6935
+Mr. Muhammad Omar Jamil|Instructor|omar.jamil@isb.nu.edu.pk||5136|7456
+## Sciences and Humanities
+Dr. Khadija Farooq|Incharge (Sciences & Humanities) & Assistant Professor|khadija.farooq@nu.edu.pk||6100|3938
+Dr. Syed Irfan Shah|Professor|Irfan.shah@nu.edu.pk|1|6108|4220
+Dr. M. Usman Ashraf|Professor|usman.ashraf@nu.edu.pk|1|6112|4218
+Dr. Muhammad Tayyeb Nadeem|Professor|tayyeb.nadeem@nu.edu.pk|1|6106|4385
+Dr. Hamda Khan|Associate Professor|hamda.khan@nu.edu.pk||362|5248
+Dr. Muhammad Ali|Associate Professor|m.ali@nu.edu.pk|1|357|4219
+Ms. Aisha Ijaz|Assistant Professor|aisha.ijaz@nu.edu.pk||362|3940
+Ms. Sumayyah Malik|Assistant Professor|sumayyah.malik@nu.edu.pk||6125|6056
+Mr. Shahzad Mahmood|Assistant Professor|shahzad.mahmood@nu.edu.pk||209|3442
+Mr. Khalil Ullah|Assistant Professor|khalil.awan@nu.edu.pk||358|4576
+Dr. Farah Jabeen Awan|Assistant Professor|farah.awan@nu.edu.pk||105|4214
+Ms. Memoona Rasool|Assistant Professor|maimoona.rasool@nu.edu.pk||6115|9383
+Dr. Mehwish Hassan|Assistant Professor|mehwish.hassan@nu.edu.pk||363|4127
+Dr. Muhammad Ibrahim|Assistant Professor|m.ibraheem@nu.edu.pk||394|6380
+Ms. Zunera Malik|Lecturer|zunaira.malik@nu.edu.pk||382|5902
+Ms. Sumera Abbas|Lecturer|sumera.abbas@nu.edu.pk||388|9529
+Ms. Sanaa Ilyas|Lecturer|sanaa.ilyas@nu.edu.pk||6114|5898
+Ms. Sadia Nauman|Lecturer|sadia.nauman@nu.edu.pk||6118|9341
+Dr. Sehrish Hassan Shigri|Lecturer|sehrish.hassan@nu.edu.pk||257|5354
+Ms. Maria Mazhar|Lecturer|maria.mazhar@isb.nu.edu.pk||530|7007
+Ms. Tayyaba Waseem|Lecturer|tayyaba.waseem@isb.nu.edu.pk|||6918
+Mr. Muhammad Waqar Ahmad Khan|Lecturer|waqar.ahmad@isb.nu.edu.pk|||7263
+Ms. Mehreen|Lecturer|mehreen@nu.edu.pk|||6533
+Ms. Tehmina Ejaz|Lecturer|tehmina.ejaz@isb.nu.edu.pk||374|7248
+Mr. Hasham Ahmad|Lecturer|hasham.ahmad@nu.edu.pk||6121|6287
+Mr. Hafiz Muhammad Hammad|Lecturer|hafiz.hammad@isb.nu.edu.pk||394|7073
+Mr. Muhammad Ajmal Khan|Lecturer|muhammad.ajmal@nu.edu.pk||388|6233
+Mr. Muhammad Saqib|Lecturer|muhammad.saqib@isb.nu.edu.pk||394|7072
+Ms. Lubna|Lecturer|lubna@nu.edu.pk|||6060
+Ms. Asefa Zareen Khilji|Lecturer|asefa.zareen@isb.nu.edu.pk||612|7265
+Mr. Faisal ur Rehman|Lecturer|faisal.rehman@isb.nu.edu.pk||394|7071
+Ms. Hajra Khalid|Lecturer|hajra.khalid@nu.edu.pk||638|6055
+Mr. Muhammad Umer|Instructor|muhammad.umer@isb.nu.edu.pk|||7260
+Mr. Abdul Basit|Instructor|abdul.basit@isb.nu.edu.pk|||7131
