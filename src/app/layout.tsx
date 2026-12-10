@@ -10,6 +10,7 @@ import "./globals.css";
 import { CommandPalette } from "@/components/CommandPalette";
 import { BottomNav, NavProgress, Spotlight } from "@/components/Effects";
 import { SiteBackdrop } from "@/components/SiteBackdrop";
+import { ExtensionRibbon } from "@/components/ExtensionRibbon";
 import { SiteHeader } from "@/components/SiteHeader";
 import { RegisterServiceWorker } from "@/components/OfflinePapers";
 
@@ -58,6 +59,8 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         >
           Skip to content
         </a>
+
+        <ExtensionRibbon />
 
         {!isConfigured && (
           <p className="bg-hi px-4 py-2 text-center text-sm font-medium">

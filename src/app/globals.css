@@ -514,3 +514,31 @@ body {
     max-width: none !important;
   }
 }
+
+/* Top ribbon: the message scrolls left and loops; hover or focus pauses it. */
+.ribbon-move {
+  animation: ribbon-scroll 40s linear infinite;
+  will-change: transform;
+}
+.ribbon-track:hover .ribbon-move,
+.ribbon-track:focus-visible .ribbon-move {
+  animation-play-state: paused;
+}
+@keyframes ribbon-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ribbon-move {
+    animation: none;
+  }
+}
+@media print {
+  .ribbon {
+    display: none !important;
+  }
+}
