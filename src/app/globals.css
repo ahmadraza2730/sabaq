@@ -517,7 +517,7 @@ body {
 
 /* Top ribbon: the message scrolls left and loops; hover or focus pauses it. */
 .ribbon-move {
-  animation: ribbon-scroll 40s linear infinite;
+  animation: ribbon-scroll 16s linear infinite;
   will-change: transform;
 }
 .ribbon-track:hover .ribbon-move,
