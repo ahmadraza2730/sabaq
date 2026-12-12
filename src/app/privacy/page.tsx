@@ -20,7 +20,7 @@ export default function PrivacyPage() {
       <p className="mt-2 text-sm text-ink-soft">Last updated {UPDATED}</p>
 
       <p className="mt-6">
-        Sabaq (sabaq-black.vercel.app) is a study site for FAST-NUCES students,
+        Sabaq (sabaq-fast.vercel.app) is a study site for FAST-NUCES students,
         made by Muhammad Ahmad. This page explains what Sabaq stores, why, and
         how to remove it. Questions go to{" "}
         <a href={`mailto:${CONTACT_EMAIL}`} className="underline">{CONTACT_EMAIL}</a>.
